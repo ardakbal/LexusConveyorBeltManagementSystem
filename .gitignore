@@ -1,0 +1,9 @@
+# Gerçek Blynk Token ve Wi-Fi şifreleri
+Arduino/BlynkConfig.h
+
+# Python ve Model Dosyaları
+__pycache__/
+venv/
+.env
+*.pt
+*.onnx
