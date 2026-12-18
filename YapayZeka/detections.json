@@ -1,0 +1,5145 @@
+{
+  "summary": {
+    "paper": 252,
+    "plastic": 167,
+    "metal": 5,
+    "total": 424
+  },
+  "detections": [
+    {
+      "object_id": 1,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.7876,
+      "bbox": {
+        "x": 253,
+        "y": 358,
+        "w": 106,
+        "h": 60
+      },
+      "timestamp": "2026-12-16T15:42:20.177181+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.795,
+      "bbox": {
+        "x": 340,
+        "y": 48,
+        "w": 225,
+        "h": 226
+      },
+      "timestamp": "2026-12-16T15:42:20.229919+03:00"
+    },
+    {
+      "object_id": 3,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9945,
+      "bbox": {
+        "x": 182,
+        "y": 48,
+        "w": 381,
+        "h": 381
+      },
+      "timestamp": "2026-12-16T15:42:20.394601+03:00"
+    },
+    {
+      "object_id": 4,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9935,
+      "bbox": {
+        "x": 459,
+        "y": 386,
+        "w": 103,
+        "h": 46
+      },
+      "timestamp": "2026-12-16T15:42:21.161645+03:00"
+    },
+    {
+      "object_id": 6,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.8522,
+      "bbox": {
+        "x": 458,
+        "y": 107,
+        "w": 118,
+        "h": 238
+      },
+      "timestamp": "2026-12-16T15:42:23.329057+03:00"
+    },
+    {
+      "object_id": 7,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9329,
+      "bbox": {
+        "x": 84,
+        "y": 293,
+        "w": 419,
+        "h": 139
+      },
+      "timestamp": "2026-12-16T15:42:26.229357+03:00"
+    },
+    {
+      "object_id": 8,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.6577,
+      "bbox": {
+        "x": 375,
+        "y": 55,
+        "w": 161,
+        "h": 222
+      },
+      "timestamp": "2026-12-16T15:42:26.251606+03:00"
+    },
+    {
+      "object_id": 13,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.6732,
+      "bbox": {
+        "x": 97,
+        "y": 344,
+        "w": 214,
+        "h": 66
+      },
+      "timestamp": "2026-12-16T15:42:30.831078+03:00"
+    },
+    {
+      "object_id": 14,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.9995,
+      "bbox": {
+        "x": 170,
+        "y": 48,
+        "w": 393,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:42:31.048923+03:00"
+    },
+    {
+      "object_id": 15,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.6456,
+      "bbox": {
+        "x": 260,
+        "y": 319,
+        "w": 151,
+        "h": 77
+      },
+      "timestamp": "2026-12-16T15:42:31.652465+03:00"
+    },
+    {
+      "object_id": 16,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.5507,
+      "bbox": {
+        "x": 377,
+        "y": 65,
+        "w": 64,
+        "h": 91
+      },
+      "timestamp": "2026-12-16T15:42:34.635892+03:00"
+    },
+    {
+      "object_id": 17,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.5762,
+      "bbox": {
+        "x": 237,
+        "y": 361,
+        "w": 117,
+        "h": 60
+      },
+      "timestamp": "2026-12-16T15:42:36.867995+03:00"
+    },
+    {
+      "object_id": 18,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.5861,
+      "bbox": {
+        "x": 477,
+        "y": 48,
+        "w": 86,
+        "h": 203
+      },
+      "timestamp": "2026-12-16T15:42:37.251896+03:00"
+    },
+    {
+      "object_id": 19,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.7185,
+      "bbox": {
+        "x": 254,
+        "y": 335,
+        "w": 124,
+        "h": 55
+      },
+      "timestamp": "2026-12-16T15:42:38.768423+03:00"
+    },
+    {
+      "object_id": 20,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.8499,
+      "bbox": {
+        "x": 329,
+        "y": 323,
+        "w": 143,
+        "h": 109
+      },
+      "timestamp": "2026-12-16T15:42:39.900731+03:00"
+    },
+    {
+      "object_id": 24,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9226,
+      "bbox": {
+        "x": 187,
+        "y": 341,
+        "w": 120,
+        "h": 73
+      },
+      "timestamp": "2026-12-16T15:42:44.035383+03:00"
+    },
+    {
+      "object_id": 25,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.6421,
+      "bbox": {
+        "x": 383,
+        "y": 372,
+        "w": 71,
+        "h": 60
+      },
+      "timestamp": "2026-12-16T15:42:44.219477+03:00"
+    },
+    {
+      "object_id": 26,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.698,
+      "bbox": {
+        "x": 177,
+        "y": 392,
+        "w": 92,
+        "h": 40
+      },
+      "timestamp": "2026-12-16T15:42:45.469937+03:00"
+    },
+    {
+      "object_id": 27,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.5485,
+      "bbox": {
+        "x": 172,
+        "y": 351,
+        "w": 107,
+        "h": 58
+      },
+      "timestamp": "2026-12-16T15:42:46.517559+03:00"
+    },
+    {
+      "object_id": 29,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.7853,
+      "bbox": {
+        "x": 325,
+        "y": 75,
+        "w": 178,
+        "h": 338
+      },
+      "timestamp": "2026-12-16T15:42:47.035262+03:00"
+    },
+    {
+      "object_id": 30,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.8615,
+      "bbox": {
+        "x": 77,
+        "y": 194,
+        "w": 187,
+        "h": 211
+      },
+      "timestamp": "2026-12-16T15:42:47.052009+03:00"
+    },
+    {
+      "object_id": 33,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9791,
+      "bbox": {
+        "x": 245,
+        "y": 125,
+        "w": 172,
+        "h": 307
+      },
+      "timestamp": "2026-12-16T15:42:47.930887+03:00"
+    },
+    {
+      "object_id": 32,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.692,
+      "bbox": {
+        "x": 443,
+        "y": 81,
+        "w": 87,
+        "h": 162
+      },
+      "timestamp": "2026-12-16T15:42:48.012003+03:00"
+    },
+    {
+      "object_id": 36,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.7545,
+      "bbox": {
+        "x": 448,
+        "y": 74,
+        "w": 102,
+        "h": 167
+      },
+      "timestamp": "2026-12-16T15:42:50.333514+03:00"
+    },
+    {
+      "object_id": 37,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9549,
+      "bbox": {
+        "x": 439,
+        "y": 134,
+        "w": 108,
+        "h": 276
+      },
+      "timestamp": "2026-12-16T15:42:51.425253+03:00"
+    },
+    {
+      "object_id": 38,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9827,
+      "bbox": {
+        "x": 200,
+        "y": 204,
+        "w": 79,
+        "h": 228
+      },
+      "timestamp": "2026-12-16T15:42:52.301674+03:00"
+    },
+    {
+      "object_id": 40,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.7967,
+      "bbox": {
+        "x": 462,
+        "y": 242,
+        "w": 114,
+        "h": 171
+      },
+      "timestamp": "2026-12-16T15:42:52.779411+03:00"
+    },
+    {
+      "object_id": 41,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9951,
+      "bbox": {
+        "x": 295,
+        "y": 217,
+        "w": 183,
+        "h": 215
+      },
+      "timestamp": "2026-12-16T15:42:53.565398+03:00"
+    },
+    {
+      "object_id": 42,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.8784,
+      "bbox": {
+        "x": 78,
+        "y": 195,
+        "w": 191,
+        "h": 205
+      },
+      "timestamp": "2026-12-16T15:42:53.583590+03:00"
+    },
+    {
+      "object_id": 43,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.9947,
+      "bbox": {
+        "x": 77,
+        "y": 194,
+        "w": 405,
+        "h": 238
+      },
+      "timestamp": "2026-12-16T15:42:54.291695+03:00"
+    },
+    {
+      "object_id": 44,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.9161,
+      "bbox": {
+        "x": 216,
+        "y": 182,
+        "w": 229,
+        "h": 250
+      },
+      "timestamp": "2026-12-16T15:42:56.523284+03:00"
+    },
+    {
+      "object_id": 45,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.7125,
+      "bbox": {
+        "x": 116,
+        "y": 48,
+        "w": 81,
+        "h": 47
+      },
+      "timestamp": "2026-12-16T15:42:59.287219+03:00"
+    },
+    {
+      "object_id": 46,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.7516,
+      "bbox": {
+        "x": 116,
+        "y": 48,
+        "w": 79,
+        "h": 46
+      },
+      "timestamp": "2026-12-16T15:43:00.173282+03:00"
+    },
+    {
+      "object_id": 47,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.6819,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 485,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:43:01.698956+03:00"
+    },
+    {
+      "object_id": 53,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9775,
+      "bbox": {
+        "x": 360,
+        "y": 202,
+        "w": 87,
+        "h": 81
+      },
+      "timestamp": "2026-12-16T15:44:03.875760+03:00"
+    },
+    {
+      "object_id": 55,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.817,
+      "bbox": {
+        "x": 145,
+        "y": 211,
+        "w": 347,
+        "h": 221
+      },
+      "timestamp": "2026-12-16T15:44:09.534312+03:00"
+    },
+    {
+      "object_id": 56,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.4452,
+      "bbox": {
+        "x": 366,
+        "y": 48,
+        "w": 170,
+        "h": 48
+      },
+      "timestamp": "2026-12-16T15:44:10.269875+03:00"
+    },
+    {
+      "object_id": 57,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.8781,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 455,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:44:10.738982+03:00"
+    },
+    {
+      "object_id": 58,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.9978,
+      "bbox": {
+        "x": 77,
+        "y": 295,
+        "w": 355,
+        "h": 137
+      },
+      "timestamp": "2026-12-16T15:44:12.244077+03:00"
+    },
+    {
+      "object_id": 61,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.8342,
+      "bbox": {
+        "x": 164,
+        "y": 254,
+        "w": 205,
+        "h": 102
+      },
+      "timestamp": "2026-12-16T15:44:16.724575+03:00"
+    },
+    {
+      "object_id": 64,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.8349,
+      "bbox": {
+        "x": 78,
+        "y": 261,
+        "w": 213,
+        "h": 171
+      },
+      "timestamp": "2026-12-16T15:44:18.419122+03:00"
+    },
+    {
+      "object_id": 63,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.6865,
+      "bbox": {
+        "x": 381,
+        "y": 289,
+        "w": 51,
+        "h": 105
+      },
+      "timestamp": "2026-12-16T15:44:18.596582+03:00"
+    },
+    {
+      "object_id": 65,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.9036,
+      "bbox": {
+        "x": 410,
+        "y": 299,
+        "w": 65,
+        "h": 133
+      },
+      "timestamp": "2026-12-16T15:44:23.263946+03:00"
+    },
+    {
+      "object_id": 69,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.7702,
+      "bbox": {
+        "x": 78,
+        "y": 152,
+        "w": 302,
+        "h": 245
+      },
+      "timestamp": "2026-12-16T15:44:25.429543+03:00"
+    },
+    {
+      "object_id": 70,
+      "label": "paper",
+      "raw_label": "paper",
+      "confidence": 0.9947,
+      "bbox": {
+        "x": 254,
+        "y": 295,
+        "w": 78,
+        "h": 85
+      },
+      "timestamp": "2026-12-16T15:44:26.197844+03:00"
+    },
+    {
+      "object_id": 73,
+      "label": "plastic",
+      "raw_label": "plastic",
+      "confidence": 0.8566,
+      "bbox": {
+        "x": 79,
+        "y": 66,
+        "w": 364,
+        "h": 241
+      },
+      "timestamp": "2026-12-16T15:44:31.932812+03:00"
+    },
+    {
+      "object_id": 74,
+      "label": "paper",
+      "raw_label": "cardboard",
+      "confidence": 0.5678,
+      "bbox": {
+        "x": 113,
+        "y": 242,
+        "w": 337,
+        "h": 190
+      },
+      "timestamp": "2026-12-16T15:44:32.328122+03:00"
+    },
+    {
+      "object_id": 1,
+      "label": "paper",
+      "confidence": 0.6332,
+      "bbox": {
+        "x": 77,
+        "y": 250,
+        "w": 178,
+        "h": 182
+      },
+      "timestamp": "2026-12-16T15:49:43.600837+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "plastic",
+      "confidence": 0.9498,
+      "bbox": {
+        "x": 79,
+        "y": 273,
+        "w": 233,
+        "h": 159
+      },
+      "timestamp": "2026-12-16T15:49:49.401257+03:00"
+    },
+    {
+      "object_id": 4,
+      "label": "paper",
+      "confidence": 0.8399,
+      "bbox": {
+        "x": 249,
+        "y": 268,
+        "w": 138,
+        "h": 129
+      },
+      "timestamp": "2026-12-16T15:49:55.312698+03:00"
+    },
+    {
+      "object_id": 5,
+      "label": "paper",
+      "confidence": 0.9393,
+      "bbox": {
+        "x": 189,
+        "y": 250,
+        "w": 163,
+        "h": 132
+      },
+      "timestamp": "2026-12-16T15:49:57.285686+03:00"
+    },
+    {
+      "object_id": 11,
+      "label": "plastic",
+      "confidence": 0.7645,
+      "bbox": {
+        "x": 77,
+        "y": 170,
+        "w": 332,
+        "h": 262
+      },
+      "timestamp": "2026-12-16T15:50:02.614022+03:00"
+    },
+    {
+      "object_id": 13,
+      "label": "paper",
+      "confidence": 0.8762,
+      "bbox": {
+        "x": 78,
+        "y": 129,
+        "w": 174,
+        "h": 236
+      },
+      "timestamp": "2026-12-16T15:50:08.646888+03:00"
+    },
+    {
+      "object_id": 16,
+      "label": "paper",
+      "confidence": 0.9161,
+      "bbox": {
+        "x": 78,
+        "y": 118,
+        "w": 285,
+        "h": 296
+      },
+      "timestamp": "2026-12-16T15:50:13.635496+03:00"
+    },
+    {
+      "object_id": 17,
+      "label": "plastic",
+      "confidence": 0.9437,
+      "bbox": {
+        "x": 205,
+        "y": 269,
+        "w": 124,
+        "h": 108
+      },
+      "timestamp": "2026-12-16T15:50:15.774749+03:00"
+    },
+    {
+      "object_id": 19,
+      "label": "plastic",
+      "confidence": 0.7312,
+      "bbox": {
+        "x": 206,
+        "y": 249,
+        "w": 192,
+        "h": 183
+      },
+      "timestamp": "2026-12-16T15:50:29.364022+03:00"
+    },
+    {
+      "object_id": 21,
+      "label": "plastic",
+      "confidence": 0.9757,
+      "bbox": {
+        "x": 168,
+        "y": 290,
+        "w": 94,
+        "h": 92
+      },
+      "timestamp": "2026-12-16T15:50:36.542228+03:00"
+    },
+    {
+      "object_id": 22,
+      "label": "paper",
+      "confidence": 0.9376,
+      "bbox": {
+        "x": 89,
+        "y": 200,
+        "w": 289,
+        "h": 203
+      },
+      "timestamp": "2026-12-16T15:50:43.365709+03:00"
+    },
+    {
+      "object_id": 26,
+      "label": "paper",
+      "confidence": 0.8896,
+      "bbox": {
+        "x": 137,
+        "y": 196,
+        "w": 179,
+        "h": 115
+      },
+      "timestamp": "2026-12-16T15:50:51.682293+03:00"
+    },
+    {
+      "object_id": 28,
+      "label": "paper",
+      "confidence": 0.9629,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:50:54.574413+03:00"
+    },
+    {
+      "object_id": 30,
+      "label": "plastic",
+      "confidence": 0.9195,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 367,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:50:58.733052+03:00"
+    },
+    {
+      "object_id": 36,
+      "label": "plastic",
+      "confidence": 0.905,
+      "bbox": {
+        "x": 194,
+        "y": 287,
+        "w": 142,
+        "h": 145
+      },
+      "timestamp": "2026-12-16T15:51:15.010694+03:00"
+    },
+    {
+      "object_id": 37,
+      "label": "plastic",
+      "confidence": 0.9587,
+      "bbox": {
+        "x": 111,
+        "y": 215,
+        "w": 282,
+        "h": 196
+      },
+      "timestamp": "2026-12-16T15:51:18.248239+03:00"
+    },
+    {
+      "object_id": 39,
+      "label": "plastic",
+      "confidence": 0.9126,
+      "bbox": {
+        "x": 199,
+        "y": 292,
+        "w": 302,
+        "h": 140
+      },
+      "timestamp": "2026-12-16T15:51:21.492851+03:00"
+    },
+    {
+      "object_id": 42,
+      "label": "plastic",
+      "confidence": 0.9234,
+      "bbox": {
+        "x": 186,
+        "y": 294,
+        "w": 166,
+        "h": 138
+      },
+      "timestamp": "2026-12-16T15:51:25.460984+03:00"
+    },
+    {
+      "object_id": 45,
+      "label": "paper",
+      "confidence": 0.9987,
+      "bbox": {
+        "x": 78,
+        "y": 193,
+        "w": 306,
+        "h": 203
+      },
+      "timestamp": "2026-12-16T15:51:29.143680+03:00"
+    },
+    {
+      "object_id": 47,
+      "label": "paper",
+      "confidence": 0.8241,
+      "bbox": {
+        "x": 162,
+        "y": 302,
+        "w": 138,
+        "h": 109
+      },
+      "timestamp": "2026-12-16T15:51:32.873921+03:00"
+    },
+    {
+      "object_id": 48,
+      "label": "paper",
+      "confidence": 0.7971,
+      "bbox": {
+        "x": 144,
+        "y": 217,
+        "w": 134,
+        "h": 114
+      },
+      "timestamp": "2026-12-16T15:51:33.913134+03:00"
+    },
+    {
+      "object_id": 49,
+      "label": "paper",
+      "confidence": 0.7903,
+      "bbox": {
+        "x": 196,
+        "y": 306,
+        "w": 114,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T15:51:35.077260+03:00"
+    },
+    {
+      "object_id": 50,
+      "label": "paper",
+      "confidence": 0.9553,
+      "bbox": {
+        "x": 77,
+        "y": 64,
+        "w": 294,
+        "h": 179
+      },
+      "timestamp": "2026-12-16T15:51:38.975874+03:00"
+    },
+    {
+      "object_id": 53,
+      "label": "paper",
+      "confidence": 0.9629,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:51:44.479089+03:00"
+    },
+    {
+      "object_id": 55,
+      "label": "plastic",
+      "confidence": 0.9195,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:51:46.635649+03:00"
+    },
+    {
+      "object_id": 56,
+      "label": "plastic",
+      "confidence": 0.9204,
+      "bbox": {
+        "x": 304,
+        "y": 337,
+        "w": 259,
+        "h": 95
+      },
+      "timestamp": "2026-12-16T15:52:01.997810+03:00"
+    },
+    {
+      "object_id": 57,
+      "label": "plastic",
+      "confidence": 0.8494,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 485,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:52:20.381325+03:00"
+    },
+    {
+      "object_id": 58,
+      "label": "plastic",
+      "confidence": 0.8712,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:52:21.661254+03:00"
+    },
+    {
+      "object_id": 62,
+      "label": "paper",
+      "confidence": 0.9876,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:52:23.282091+03:00"
+    },
+    {
+      "object_id": 63,
+      "label": "paper",
+      "confidence": 0.9538,
+      "bbox": {
+        "x": 80,
+        "y": 48,
+        "w": 482,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:52:25.176007+03:00"
+    },
+    {
+      "object_id": 66,
+      "label": "paper",
+      "confidence": 0.991,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:52:56.470835+03:00"
+    },
+    {
+      "object_id": 67,
+      "label": "paper",
+      "confidence": 0.9965,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:52:57.637609+03:00"
+    },
+    {
+      "object_id": 69,
+      "label": "paper",
+      "confidence": 0.9942,
+      "bbox": {
+        "x": 360,
+        "y": 48,
+        "w": 203,
+        "h": 151
+      },
+      "timestamp": "2026-12-16T15:53:05.163279+03:00"
+    },
+    {
+      "object_id": 70,
+      "label": "paper",
+      "confidence": 0.9456,
+      "bbox": {
+        "x": 116,
+        "y": 48,
+        "w": 119,
+        "h": 113
+      },
+      "timestamp": "2026-12-16T15:53:05.200390+03:00"
+    },
+    {
+      "object_id": 71,
+      "label": "paper",
+      "confidence": 0.9999,
+      "bbox": {
+        "x": 337,
+        "y": 48,
+        "w": 226,
+        "h": 227
+      },
+      "timestamp": "2026-12-16T15:53:06.309482+03:00"
+    },
+    {
+      "object_id": 73,
+      "label": "paper",
+      "confidence": 0.8971,
+      "bbox": {
+        "x": 343,
+        "y": 48,
+        "w": 108,
+        "h": 104
+      },
+      "timestamp": "2026-12-16T15:53:12.591585+03:00"
+    },
+    {
+      "object_id": 74,
+      "label": "paper",
+      "confidence": 0.8519,
+      "bbox": {
+        "x": 391,
+        "y": 146,
+        "w": 99,
+        "h": 122
+      },
+      "timestamp": "2026-12-16T15:53:18.940298+03:00"
+    },
+    {
+      "object_id": 76,
+      "label": "plastic",
+      "confidence": 0.9998,
+      "bbox": {
+        "x": 389,
+        "y": 48,
+        "w": 167,
+        "h": 201
+      },
+      "timestamp": "2026-12-16T15:53:23.473902+03:00"
+    },
+    {
+      "object_id": 78,
+      "label": "paper",
+      "confidence": 0.9771,
+      "bbox": {
+        "x": 319,
+        "y": 48,
+        "w": 118,
+        "h": 201
+      },
+      "timestamp": "2026-12-16T15:53:24.596095+03:00"
+    },
+    {
+      "object_id": 80,
+      "label": "plastic",
+      "confidence": 0.9909,
+      "bbox": {
+        "x": 353,
+        "y": 48,
+        "w": 208,
+        "h": 156
+      },
+      "timestamp": "2026-12-16T15:53:31.858572+03:00"
+    },
+    {
+      "object_id": 81,
+      "label": "plastic",
+      "confidence": 0.9107,
+      "bbox": {
+        "x": 366,
+        "y": 48,
+        "w": 194,
+        "h": 136
+      },
+      "timestamp": "2026-12-16T15:53:33.608452+03:00"
+    },
+    {
+      "object_id": 83,
+      "label": "paper",
+      "confidence": 0.8974,
+      "bbox": {
+        "x": 355,
+        "y": 48,
+        "w": 124,
+        "h": 169
+      },
+      "timestamp": "2026-12-16T15:53:41.523439+03:00"
+    },
+    {
+      "object_id": 86,
+      "label": "paper",
+      "confidence": 0.9669,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:53:53.906304+03:00"
+    },
+    {
+      "object_id": 89,
+      "label": "paper",
+      "confidence": 0.9722,
+      "bbox": {
+        "x": 438,
+        "y": 65,
+        "w": 125,
+        "h": 367
+      },
+      "timestamp": "2026-12-16T15:53:56.051303+03:00"
+    },
+    {
+      "object_id": 90,
+      "label": "paper",
+      "confidence": 0.9115,
+      "bbox": {
+        "x": 478,
+        "y": 48,
+        "w": 85,
+        "h": 104
+      },
+      "timestamp": "2026-12-16T15:53:56.586187+03:00"
+    },
+    {
+      "object_id": 93,
+      "label": "paper",
+      "confidence": 0.7061,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 158,
+        "h": 114
+      },
+      "timestamp": "2026-12-16T15:53:58.529396+03:00"
+    },
+    {
+      "object_id": 92,
+      "label": "plastic",
+      "confidence": 0.6481,
+      "bbox": {
+        "x": 85,
+        "y": 212,
+        "w": 110,
+        "h": 208
+      },
+      "timestamp": "2026-12-16T15:53:58.741599+03:00"
+    },
+    {
+      "object_id": 95,
+      "label": "paper",
+      "confidence": 0.7512,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 65,
+        "h": 292
+      },
+      "timestamp": "2026-12-16T15:54:00.561171+03:00"
+    },
+    {
+      "object_id": 98,
+      "label": "paper",
+      "confidence": 0.7953,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 207,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:01.875763+03:00"
+    },
+    {
+      "object_id": 100,
+      "label": "plastic",
+      "confidence": 0.8445,
+      "bbox": {
+        "x": 261,
+        "y": 312,
+        "w": 299,
+        "h": 120
+      },
+      "timestamp": "2026-12-16T15:54:02.525137+03:00"
+    },
+    {
+      "object_id": 101,
+      "label": "plastic",
+      "confidence": 0.9035,
+      "bbox": {
+        "x": 78,
+        "y": 283,
+        "w": 92,
+        "h": 149
+      },
+      "timestamp": "2026-12-16T15:54:02.642273+03:00"
+    },
+    {
+      "object_id": 102,
+      "label": "plastic",
+      "confidence": 0.8595,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 288,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:03.037860+03:00"
+    },
+    {
+      "object_id": 106,
+      "label": "plastic",
+      "confidence": 0.7961,
+      "bbox": {
+        "x": 362,
+        "y": 98,
+        "w": 200,
+        "h": 334
+      },
+      "timestamp": "2026-12-16T15:54:05.341962+03:00"
+    },
+    {
+      "object_id": 110,
+      "label": "plastic",
+      "confidence": 0.9543,
+      "bbox": {
+        "x": 78,
+        "y": 107,
+        "w": 121,
+        "h": 261
+      },
+      "timestamp": "2026-12-16T15:54:07.079033+03:00"
+    },
+    {
+      "object_id": 111,
+      "label": "plastic",
+      "confidence": 0.668,
+      "bbox": {
+        "x": 414,
+        "y": 48,
+        "w": 149,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:07.288701+03:00"
+    },
+    {
+      "object_id": 114,
+      "label": "paper",
+      "confidence": 0.7619,
+      "bbox": {
+        "x": 79,
+        "y": 48,
+        "w": 299,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:08.210338+03:00"
+    },
+    {
+      "object_id": 115,
+      "label": "plastic",
+      "confidence": 0.8006,
+      "bbox": {
+        "x": 462,
+        "y": 322,
+        "w": 100,
+        "h": 110
+      },
+      "timestamp": "2026-12-16T15:54:08.569358+03:00"
+    },
+    {
+      "object_id": 116,
+      "label": "plastic",
+      "confidence": 0.845,
+      "bbox": {
+        "x": 348,
+        "y": 48,
+        "w": 214,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:09.515559+03:00"
+    },
+    {
+      "object_id": 121,
+      "label": "plastic",
+      "confidence": 0.7729,
+      "bbox": {
+        "x": 106,
+        "y": 48,
+        "w": 249,
+        "h": 169
+      },
+      "timestamp": "2026-12-16T15:54:10.377721+03:00"
+    },
+    {
+      "object_id": 126,
+      "label": "plastic",
+      "confidence": 0.9662,
+      "bbox": {
+        "x": 291,
+        "y": 48,
+        "w": 65,
+        "h": 196
+      },
+      "timestamp": "2026-12-16T15:54:11.392583+03:00"
+    },
+    {
+      "object_id": 127,
+      "label": "plastic",
+      "confidence": 0.9945,
+      "bbox": {
+        "x": 477,
+        "y": 61,
+        "w": 79,
+        "h": 274
+      },
+      "timestamp": "2026-12-16T15:54:11.418072+03:00"
+    },
+    {
+      "object_id": 128,
+      "label": "plastic",
+      "confidence": 0.9019,
+      "bbox": {
+        "x": 362,
+        "y": 169,
+        "w": 127,
+        "h": 263
+      },
+      "timestamp": "2026-12-16T15:54:15.326201+03:00"
+    },
+    {
+      "object_id": 129,
+      "label": "paper",
+      "confidence": 0.8207,
+      "bbox": {
+        "x": 354,
+        "y": 132,
+        "w": 113,
+        "h": 300
+      },
+      "timestamp": "2026-12-16T15:54:18.810196+03:00"
+    },
+    {
+      "object_id": 131,
+      "label": "plastic",
+      "confidence": 0.8811,
+      "bbox": {
+        "x": 360,
+        "y": 137,
+        "w": 145,
+        "h": 295
+      },
+      "timestamp": "2026-12-16T15:54:21.159016+03:00"
+    },
+    {
+      "object_id": 134,
+      "label": "plastic",
+      "confidence": 0.996,
+      "bbox": {
+        "x": 78,
+        "y": 126,
+        "w": 129,
+        "h": 119
+      },
+      "timestamp": "2026-12-16T15:54:27.673546+03:00"
+    },
+    {
+      "object_id": 136,
+      "label": "plastic",
+      "confidence": 0.9756,
+      "bbox": {
+        "x": 280,
+        "y": 48,
+        "w": 98,
+        "h": 169
+      },
+      "timestamp": "2026-12-16T15:54:29.914951+03:00"
+    },
+    {
+      "object_id": 137,
+      "label": "plastic",
+      "confidence": 0.8833,
+      "bbox": {
+        "x": 82,
+        "y": 77,
+        "w": 117,
+        "h": 355
+      },
+      "timestamp": "2026-12-16T15:54:30.478950+03:00"
+    },
+    {
+      "object_id": 143,
+      "label": "plastic",
+      "confidence": 0.9156,
+      "bbox": {
+        "x": 77,
+        "y": 253,
+        "w": 233,
+        "h": 179
+      },
+      "timestamp": "2026-12-16T15:54:37.636040+03:00"
+    },
+    {
+      "object_id": 144,
+      "label": "paper",
+      "confidence": 0.9052,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 444,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:37.960228+03:00"
+    },
+    {
+      "object_id": 148,
+      "label": "paper",
+      "confidence": 0.8918,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 483,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:44.031379+03:00"
+    },
+    {
+      "object_id": 150,
+      "label": "paper",
+      "confidence": 0.9816,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 286,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:47.442972+03:00"
+    },
+    {
+      "object_id": 152,
+      "label": "paper",
+      "confidence": 0.9743,
+      "bbox": {
+        "x": 334,
+        "y": 48,
+        "w": 228,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:51.076282+03:00"
+    },
+    {
+      "object_id": 155,
+      "label": "plastic",
+      "confidence": 0.6396,
+      "bbox": {
+        "x": 193,
+        "y": 48,
+        "w": 368,
+        "h": 319
+      },
+      "timestamp": "2026-12-16T15:54:53.825455+03:00"
+    },
+    {
+      "object_id": 156,
+      "label": "plastic",
+      "confidence": 0.9605,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 68,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:54:54.141869+03:00"
+    },
+    {
+      "object_id": 159,
+      "label": "paper",
+      "confidence": 0.8497,
+      "bbox": {
+        "x": 84,
+        "y": 140,
+        "w": 66,
+        "h": 292
+      },
+      "timestamp": "2026-12-16T15:54:58.048162+03:00"
+    },
+    {
+      "object_id": 158,
+      "label": "plastic",
+      "confidence": 0.9927,
+      "bbox": {
+        "x": 314,
+        "y": 317,
+        "w": 103,
+        "h": 115
+      },
+      "timestamp": "2026-12-16T15:54:59.553275+03:00"
+    },
+    {
+      "object_id": 162,
+      "label": "paper",
+      "confidence": 0.8994,
+      "bbox": {
+        "x": 101,
+        "y": 48,
+        "w": 389,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:55:02.640858+03:00"
+    },
+    {
+      "object_id": 166,
+      "label": "paper",
+      "confidence": 0.972,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 484,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:55:06.909441+03:00"
+    },
+    {
+      "object_id": 167,
+      "label": "paper",
+      "confidence": 0.9687,
+      "bbox": {
+        "x": 89,
+        "y": 122,
+        "w": 141,
+        "h": 166
+      },
+      "timestamp": "2026-12-16T15:55:07.743260+03:00"
+    },
+    {
+      "object_id": 168,
+      "label": "paper",
+      "confidence": 0.9984,
+      "bbox": {
+        "x": 317,
+        "y": 169,
+        "w": 148,
+        "h": 185
+      },
+      "timestamp": "2026-12-16T15:55:07.777943+03:00"
+    },
+    {
+      "object_id": 169,
+      "label": "plastic",
+      "confidence": 0.9195,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:55:09.506549+03:00"
+    },
+    {
+      "object_id": 175,
+      "label": "paper",
+      "confidence": 0.9863,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 348,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:55:30.824448+03:00"
+    },
+    {
+      "object_id": 178,
+      "label": "paper",
+      "confidence": 0.9879,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 384,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:55:34.590728+03:00"
+    },
+    {
+      "object_id": 179,
+      "label": "plastic",
+      "confidence": 0.7962,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 208,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T15:55:37.981260+03:00"
+    },
+    {
+      "object_id": 182,
+      "label": "paper",
+      "confidence": 0.9233,
+      "bbox": {
+        "x": 77,
+        "y": 301,
+        "w": 112,
+        "h": 131
+      },
+      "timestamp": "2026-12-16T15:55:40.925021+03:00"
+    },
+    {
+      "object_id": 183,
+      "label": "plastic",
+      "confidence": 0.9744,
+      "bbox": {
+        "x": 168,
+        "y": 62,
+        "w": 114,
+        "h": 324
+      },
+      "timestamp": "2026-12-16T15:55:42.047738+03:00"
+    },
+    {
+      "object_id": 184,
+      "label": "paper",
+      "confidence": 0.8334,
+      "bbox": {
+        "x": 383,
+        "y": 252,
+        "w": 143,
+        "h": 180
+      },
+      "timestamp": "2026-12-16T15:55:42.412312+03:00"
+    },
+    {
+      "object_id": 187,
+      "label": "paper",
+      "confidence": 0.9532,
+      "bbox": {
+        "x": 141,
+        "y": 48,
+        "w": 143,
+        "h": 265
+      },
+      "timestamp": "2026-12-16T15:55:47.792632+03:00"
+    },
+    {
+      "object_id": 189,
+      "label": "paper",
+      "confidence": 0.8374,
+      "bbox": {
+        "x": 163,
+        "y": 91,
+        "w": 75,
+        "h": 164
+      },
+      "timestamp": "2026-12-16T15:55:52.539369+03:00"
+    },
+    {
+      "object_id": 190,
+      "label": "paper",
+      "confidence": 0.7165,
+      "bbox": {
+        "x": 89,
+        "y": 48,
+        "w": 200,
+        "h": 118
+      },
+      "timestamp": "2026-12-16T15:56:10.845352+03:00"
+    },
+    {
+      "object_id": 194,
+      "label": "paper",
+      "confidence": 0.9964,
+      "bbox": {
+        "x": 168,
+        "y": 92,
+        "w": 106,
+        "h": 329
+      },
+      "timestamp": "2026-12-16T15:56:13.050685+03:00"
+    },
+    {
+      "object_id": 196,
+      "label": "paper",
+      "confidence": 0.985,
+      "bbox": {
+        "x": 127,
+        "y": 118,
+        "w": 103,
+        "h": 302
+      },
+      "timestamp": "2026-12-16T15:56:17.401318+03:00"
+    },
+    {
+      "object_id": 198,
+      "label": "paper",
+      "confidence": 0.9823,
+      "bbox": {
+        "x": 156,
+        "y": 120,
+        "w": 112,
+        "h": 222
+      },
+      "timestamp": "2026-12-16T15:56:19.357450+03:00"
+    },
+    {
+      "object_id": 201,
+      "label": "paper",
+      "confidence": 0.8572,
+      "bbox": {
+        "x": 78,
+        "y": 104,
+        "w": 81,
+        "h": 162
+      },
+      "timestamp": "2026-12-16T15:56:22.894385+03:00"
+    },
+    {
+      "object_id": 202,
+      "label": "paper",
+      "confidence": 0.9978,
+      "bbox": {
+        "x": 103,
+        "y": 191,
+        "w": 54,
+        "h": 219
+      },
+      "timestamp": "2026-12-16T15:56:26.848317+03:00"
+    },
+    {
+      "object_id": 206,
+      "label": "paper",
+      "confidence": 0.8782,
+      "bbox": {
+        "x": 100,
+        "y": 138,
+        "w": 82,
+        "h": 114
+      },
+      "timestamp": "2026-12-16T15:56:37.642486+03:00"
+    },
+    {
+      "object_id": 207,
+      "label": "paper",
+      "confidence": 0.8462,
+      "bbox": {
+        "x": 144,
+        "y": 48,
+        "w": 77,
+        "h": 127
+      },
+      "timestamp": "2026-12-16T15:56:53.256908+03:00"
+    },
+    {
+      "object_id": 208,
+      "label": "paper",
+      "confidence": 0.9305,
+      "bbox": {
+        "x": 89,
+        "y": 297,
+        "w": 188,
+        "h": 135
+      },
+      "timestamp": "2026-12-16T15:56:59.457341+03:00"
+    },
+    {
+      "object_id": 210,
+      "label": "plastic",
+      "confidence": 0.9905,
+      "bbox": {
+        "x": 84,
+        "y": 342,
+        "w": 190,
+        "h": 90
+      },
+      "timestamp": "2026-12-16T15:57:10.054619+03:00"
+    },
+    {
+      "object_id": 211,
+      "label": "plastic",
+      "confidence": 0.9924,
+      "bbox": {
+        "x": 78,
+        "y": 177,
+        "w": 97,
+        "h": 183
+      },
+      "timestamp": "2026-12-16T15:57:16.187762+03:00"
+    },
+    {
+      "object_id": 215,
+      "label": "plastic",
+      "confidence": 0.969,
+      "bbox": {
+        "x": 78,
+        "y": 266,
+        "w": 89,
+        "h": 158
+      },
+      "timestamp": "2026-12-16T15:57:33.989073+03:00"
+    },
+    {
+      "object_id": 216,
+      "label": "plastic",
+      "confidence": 0.9997,
+      "bbox": {
+        "x": 84,
+        "y": 332,
+        "w": 154,
+        "h": 100
+      },
+      "timestamp": "2026-12-16T15:57:39.421891+03:00"
+    },
+    {
+      "object_id": 217,
+      "label": "plastic",
+      "confidence": 0.998,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 146,
+        "h": 80
+      },
+      "timestamp": "2026-12-16T15:57:51.859826+03:00"
+    },
+    {
+      "object_id": 220,
+      "label": "plastic",
+      "confidence": 0.9996,
+      "bbox": {
+        "x": 142,
+        "y": 315,
+        "w": 121,
+        "h": 117
+      },
+      "timestamp": "2026-12-16T15:57:55.989951+03:00"
+    },
+    {
+      "object_id": 221,
+      "label": "plastic",
+      "confidence": 0.9995,
+      "bbox": {
+        "x": 78,
+        "y": 312,
+        "w": 133,
+        "h": 120
+      },
+      "timestamp": "2026-12-16T15:58:06.972699+03:00"
+    },
+    {
+      "object_id": 222,
+      "label": "paper",
+      "confidence": 0.8729,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 172,
+        "h": 54
+      },
+      "timestamp": "2026-12-16T15:58:21.036838+03:00"
+    },
+    {
+      "object_id": 223,
+      "label": "plastic",
+      "confidence": 0.9884,
+      "bbox": {
+        "x": 95,
+        "y": 65,
+        "w": 88,
+        "h": 127
+      },
+      "timestamp": "2026-12-16T15:58:30.605018+03:00"
+    },
+    {
+      "object_id": 229,
+      "label": "plastic",
+      "confidence": 0.8529,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 169,
+        "h": 165
+      },
+      "timestamp": "2026-12-16T15:59:33.907487+03:00"
+    },
+    {
+      "object_id": 233,
+      "label": "plastic",
+      "confidence": 0.9799,
+      "bbox": {
+        "x": 78,
+        "y": 299,
+        "w": 157,
+        "h": 90
+      },
+      "timestamp": "2026-12-16T15:59:52.454488+03:00"
+    },
+    {
+      "object_id": 234,
+      "label": "plastic",
+      "confidence": 0.9686,
+      "bbox": {
+        "x": 213,
+        "y": 157,
+        "w": 68,
+        "h": 132
+      },
+      "timestamp": "2026-12-16T15:59:56.204336+03:00"
+    },
+    {
+      "object_id": 235,
+      "label": "plastic",
+      "confidence": 0.9756,
+      "bbox": {
+        "x": 168,
+        "y": 242,
+        "w": 67,
+        "h": 101
+      },
+      "timestamp": "2026-12-16T16:00:08.604958+03:00"
+    },
+    {
+      "object_id": 236,
+      "label": "plastic",
+      "confidence": 0.9591,
+      "bbox": {
+        "x": 110,
+        "y": 101,
+        "w": 110,
+        "h": 125
+      },
+      "timestamp": "2026-12-16T16:00:10.833998+03:00"
+    },
+    {
+      "object_id": 238,
+      "label": "plastic",
+      "confidence": 0.9942,
+      "bbox": {
+        "x": 119,
+        "y": 375,
+        "w": 135,
+        "h": 57
+      },
+      "timestamp": "2026-12-16T16:00:41.037661+03:00"
+    },
+    {
+      "object_id": 245,
+      "label": "plastic",
+      "confidence": 0.9938,
+      "bbox": {
+        "x": 159,
+        "y": 285,
+        "w": 129,
+        "h": 133
+      },
+      "timestamp": "2026-12-16T16:00:53.758685+03:00"
+    },
+    {
+      "object_id": 246,
+      "label": "plastic",
+      "confidence": 0.9993,
+      "bbox": {
+        "x": 121,
+        "y": 333,
+        "w": 159,
+        "h": 99
+      },
+      "timestamp": "2026-12-16T16:01:01.202826+03:00"
+    },
+    {
+      "object_id": 247,
+      "label": "plastic",
+      "confidence": 0.9907,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 159,
+        "h": 222
+      },
+      "timestamp": "2026-12-16T16:01:37.856621+03:00"
+    },
+    {
+      "object_id": 248,
+      "label": "plastic",
+      "confidence": 0.9931,
+      "bbox": {
+        "x": 102,
+        "y": 48,
+        "w": 157,
+        "h": 122
+      },
+      "timestamp": "2026-12-16T16:01:44.370700+03:00"
+    },
+    {
+      "object_id": 249,
+      "label": "paper",
+      "confidence": 0.8229,
+      "bbox": {
+        "x": 81,
+        "y": 157,
+        "w": 173,
+        "h": 275
+      },
+      "timestamp": "2026-12-16T16:01:48.588861+03:00"
+    },
+    {
+      "object_id": 250,
+      "label": "paper",
+      "confidence": 0.9394,
+      "bbox": {
+        "x": 128,
+        "y": 48,
+        "w": 176,
+        "h": 318
+      },
+      "timestamp": "2026-12-16T16:01:54.840181+03:00"
+    },
+    {
+      "object_id": 252,
+      "label": "plastic",
+      "confidence": 0.9725,
+      "bbox": {
+        "x": 80,
+        "y": 373,
+        "w": 161,
+        "h": 59
+      },
+      "timestamp": "2026-12-16T16:02:04.388990+03:00"
+    },
+    {
+      "object_id": 253,
+      "label": "plastic",
+      "confidence": 0.9753,
+      "bbox": {
+        "x": 89,
+        "y": 168,
+        "w": 164,
+        "h": 158
+      },
+      "timestamp": "2026-12-16T16:02:12.740550+03:00"
+    },
+    {
+      "object_id": 254,
+      "label": "plastic",
+      "confidence": 0.8965,
+      "bbox": {
+        "x": 85,
+        "y": 143,
+        "w": 179,
+        "h": 170
+      },
+      "timestamp": "2026-12-16T16:02:18.122061+03:00"
+    },
+    {
+      "object_id": 255,
+      "label": "plastic",
+      "confidence": 0.9936,
+      "bbox": {
+        "x": 81,
+        "y": 356,
+        "w": 159,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T16:02:29.591491+03:00"
+    },
+    {
+      "object_id": 257,
+      "label": "plastic",
+      "confidence": 0.9379,
+      "bbox": {
+        "x": 80,
+        "y": 48,
+        "w": 179,
+        "h": 168
+      },
+      "timestamp": "2026-12-16T16:02:42.794597+03:00"
+    },
+    {
+      "object_id": 258,
+      "label": "plastic",
+      "confidence": 0.9928,
+      "bbox": {
+        "x": 86,
+        "y": 75,
+        "w": 197,
+        "h": 170
+      },
+      "timestamp": "2026-12-16T16:02:46.107382+03:00"
+    },
+    {
+      "object_id": 259,
+      "label": "plastic",
+      "confidence": 0.9905,
+      "bbox": {
+        "x": 122,
+        "y": 73,
+        "w": 168,
+        "h": 126
+      },
+      "timestamp": "2026-12-16T16:02:50.600867+03:00"
+    },
+    {
+      "object_id": 260,
+      "label": "plastic",
+      "confidence": 0.7487,
+      "bbox": {
+        "x": 79,
+        "y": 48,
+        "w": 216,
+        "h": 107
+      },
+      "timestamp": "2026-12-16T16:02:52.563825+03:00"
+    },
+    {
+      "object_id": 261,
+      "label": "plastic",
+      "confidence": 0.9948,
+      "bbox": {
+        "x": 158,
+        "y": 48,
+        "w": 153,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T16:02:55.478890+03:00"
+    },
+    {
+      "object_id": 262,
+      "label": "plastic",
+      "confidence": 0.9967,
+      "bbox": {
+        "x": 151,
+        "y": 48,
+        "w": 133,
+        "h": 94
+      },
+      "timestamp": "2026-12-16T16:02:57.856152+03:00"
+    },
+    {
+      "object_id": 263,
+      "label": "plastic",
+      "confidence": 0.9726,
+      "bbox": {
+        "x": 151,
+        "y": 96,
+        "w": 75,
+        "h": 110
+      },
+      "timestamp": "2026-12-16T16:03:01.716968+03:00"
+    },
+    {
+      "object_id": 264,
+      "label": "plastic",
+      "confidence": 0.8953,
+      "bbox": {
+        "x": 75,
+        "y": 86,
+        "w": 232,
+        "h": 187
+      },
+      "timestamp": "2026-12-16T16:03:58.459928+03:00"
+    },
+    {
+      "object_id": 265,
+      "label": "plastic",
+      "confidence": 0.9997,
+      "bbox": {
+        "x": 153,
+        "y": 343,
+        "w": 132,
+        "h": 77
+      },
+      "timestamp": "2026-12-16T16:04:02.668830+03:00"
+    },
+    {
+      "object_id": 266,
+      "label": "plastic",
+      "confidence": 0.9212,
+      "bbox": {
+        "x": 77,
+        "y": 301,
+        "w": 167,
+        "h": 131
+      },
+      "timestamp": "2026-12-16T16:04:12.725805+03:00"
+    },
+    {
+      "object_id": 268,
+      "label": "plastic",
+      "confidence": 0.9996,
+      "bbox": {
+        "x": 139,
+        "y": 48,
+        "w": 194,
+        "h": 250
+      },
+      "timestamp": "2026-12-16T16:04:20.634022+03:00"
+    },
+    {
+      "object_id": 272,
+      "label": "plastic",
+      "confidence": 0.9931,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 137,
+        "h": 140
+      },
+      "timestamp": "2026-12-16T16:04:26.918353+03:00"
+    },
+    {
+      "object_id": 273,
+      "label": "plastic",
+      "confidence": 0.991,
+      "bbox": {
+        "x": 145,
+        "y": 300,
+        "w": 155,
+        "h": 132
+      },
+      "timestamp": "2026-12-16T16:04:28.080988+03:00"
+    },
+    {
+      "object_id": 274,
+      "label": "plastic",
+      "confidence": 0.7729,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 166,
+        "h": 82
+      },
+      "timestamp": "2026-12-16T16:04:32.437042+03:00"
+    },
+    {
+      "object_id": 275,
+      "label": "plastic",
+      "confidence": 0.9987,
+      "bbox": {
+        "x": 90,
+        "y": 338,
+        "w": 152,
+        "h": 94
+      },
+      "timestamp": "2026-12-16T16:04:40.914225+03:00"
+    },
+    {
+      "object_id": 277,
+      "label": "paper",
+      "confidence": 0.6973,
+      "bbox": {
+        "x": 158,
+        "y": 48,
+        "w": 109,
+        "h": 134
+      },
+      "timestamp": "2026-12-16T16:04:49.127645+03:00"
+    },
+    {
+      "object_id": 278,
+      "label": "paper",
+      "confidence": 0.7456,
+      "bbox": {
+        "x": 164,
+        "y": 48,
+        "w": 112,
+        "h": 155
+      },
+      "timestamp": "2026-12-16T16:04:50.535690+03:00"
+    },
+    {
+      "object_id": 281,
+      "label": "plastic",
+      "confidence": 0.9995,
+      "bbox": {
+        "x": 79,
+        "y": 339,
+        "w": 177,
+        "h": 93
+      },
+      "timestamp": "2026-12-16T16:05:01.146777+03:00"
+    },
+    {
+      "object_id": 283,
+      "label": "plastic",
+      "confidence": 0.9996,
+      "bbox": {
+        "x": 124,
+        "y": 333,
+        "w": 106,
+        "h": 67
+      },
+      "timestamp": "2026-12-16T16:05:03.816491+03:00"
+    },
+    {
+      "object_id": 284,
+      "label": "plastic",
+      "confidence": 0.9996,
+      "bbox": {
+        "x": 85,
+        "y": 220,
+        "w": 147,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T16:05:06.023988+03:00"
+    },
+    {
+      "object_id": 288,
+      "label": "plastic",
+      "confidence": 0.9987,
+      "bbox": {
+        "x": 83,
+        "y": 184,
+        "w": 125,
+        "h": 71
+      },
+      "timestamp": "2026-12-16T16:05:28.243626+03:00"
+    },
+    {
+      "object_id": 289,
+      "label": "paper",
+      "confidence": 0.8448,
+      "bbox": {
+        "x": 150,
+        "y": 48,
+        "w": 140,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:05:38.167044+03:00"
+    },
+    {
+      "object_id": 290,
+      "label": "plastic",
+      "confidence": 0.9999,
+      "bbox": {
+        "x": 77,
+        "y": 318,
+        "w": 100,
+        "h": 77
+      },
+      "timestamp": "2026-12-16T16:05:42.290915+03:00"
+    },
+    {
+      "object_id": 291,
+      "label": "plastic",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 77,
+        "y": 118,
+        "w": 93,
+        "h": 95
+      },
+      "timestamp": "2026-12-16T16:05:43.582386+03:00"
+    },
+    {
+      "object_id": 292,
+      "label": "plastic",
+      "confidence": 0.9998,
+      "bbox": {
+        "x": 77,
+        "y": 311,
+        "w": 110,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T16:05:46.962976+03:00"
+    },
+    {
+      "object_id": 293,
+      "label": "plastic",
+      "confidence": 0.999,
+      "bbox": {
+        "x": 77,
+        "y": 331,
+        "w": 121,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T16:06:00.346100+03:00"
+    },
+    {
+      "object_id": 296,
+      "label": "plastic",
+      "confidence": 0.9994,
+      "bbox": {
+        "x": 80,
+        "y": 170,
+        "w": 131,
+        "h": 88
+      },
+      "timestamp": "2026-12-16T16:06:08.478109+03:00"
+    },
+    {
+      "object_id": 300,
+      "label": "plastic",
+      "confidence": 0.9999,
+      "bbox": {
+        "x": 86,
+        "y": 329,
+        "w": 143,
+        "h": 76
+      },
+      "timestamp": "2026-12-16T16:06:14.038746+03:00"
+    },
+    {
+      "object_id": 305,
+      "label": "plastic",
+      "confidence": 0.9997,
+      "bbox": {
+        "x": 77,
+        "y": 316,
+        "w": 127,
+        "h": 85
+      },
+      "timestamp": "2026-12-16T16:06:26.020711+03:00"
+    },
+    {
+      "object_id": 304,
+      "label": "paper",
+      "confidence": 0.9954,
+      "bbox": {
+        "x": 341,
+        "y": 48,
+        "w": 222,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:06:26.476185+03:00"
+    },
+    {
+      "object_id": 307,
+      "label": "plastic",
+      "confidence": 0.9983,
+      "bbox": {
+        "x": 77,
+        "y": 182,
+        "w": 102,
+        "h": 71
+      },
+      "timestamp": "2026-12-16T16:06:33.521838+03:00"
+    },
+    {
+      "object_id": 308,
+      "label": "plastic",
+      "confidence": 0.9973,
+      "bbox": {
+        "x": 77,
+        "y": 316,
+        "w": 120,
+        "h": 97
+      },
+      "timestamp": "2026-12-16T16:06:36.019289+03:00"
+    },
+    {
+      "object_id": 310,
+      "label": "plastic",
+      "confidence": 0.7274,
+      "bbox": {
+        "x": 77,
+        "y": 298,
+        "w": 112,
+        "h": 119
+      },
+      "timestamp": "2026-12-16T16:07:01.856119+03:00"
+    },
+    {
+      "object_id": 311,
+      "label": "paper",
+      "confidence": 0.8546,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 84,
+        "h": 119
+      },
+      "timestamp": "2026-12-16T16:07:08.367053+03:00"
+    },
+    {
+      "object_id": 312,
+      "label": "plastic",
+      "confidence": 0.8286,
+      "bbox": {
+        "x": 88,
+        "y": 276,
+        "w": 189,
+        "h": 156
+      },
+      "timestamp": "2026-12-16T16:07:14.941427+03:00"
+    },
+    {
+      "object_id": 313,
+      "label": "paper",
+      "confidence": 0.9209,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 221,
+        "h": 160
+      },
+      "timestamp": "2026-12-16T16:07:20.658567+03:00"
+    },
+    {
+      "object_id": 316,
+      "label": "paper",
+      "confidence": 0.8414,
+      "bbox": {
+        "x": 78,
+        "y": 225,
+        "w": 233,
+        "h": 180
+      },
+      "timestamp": "2026-12-16T16:07:27.104554+03:00"
+    },
+    {
+      "object_id": 319,
+      "label": "paper",
+      "confidence": 0.9251,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 184,
+        "h": 89
+      },
+      "timestamp": "2026-12-16T16:07:36.993300+03:00"
+    },
+    {
+      "object_id": 321,
+      "label": "plastic",
+      "confidence": 0.973,
+      "bbox": {
+        "x": 78,
+        "y": 276,
+        "w": 86,
+        "h": 91
+      },
+      "timestamp": "2026-12-16T16:07:42.676157+03:00"
+    },
+    {
+      "object_id": 326,
+      "label": "paper",
+      "confidence": 0.9754,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 255,
+        "h": 150
+      },
+      "timestamp": "2026-12-16T16:08:03.352876+03:00"
+    },
+    {
+      "object_id": 331,
+      "label": "plastic",
+      "confidence": 0.6913,
+      "bbox": {
+        "x": 77,
+        "y": 268,
+        "w": 98,
+        "h": 164
+      },
+      "timestamp": "2026-12-16T16:08:22.623390+03:00"
+    },
+    {
+      "object_id": 332,
+      "label": "paper",
+      "confidence": 0.9761,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 258,
+        "h": 216
+      },
+      "timestamp": "2026-12-16T16:08:27.029548+03:00"
+    },
+    {
+      "object_id": 334,
+      "label": "plastic",
+      "confidence": 0.8886,
+      "bbox": {
+        "x": 77,
+        "y": 357,
+        "w": 81,
+        "h": 75
+      },
+      "timestamp": "2026-12-16T16:08:31.991018+03:00"
+    },
+    {
+      "object_id": 336,
+      "label": "paper",
+      "confidence": 0.9378,
+      "bbox": {
+        "x": 78,
+        "y": 341,
+        "w": 163,
+        "h": 91
+      },
+      "timestamp": "2026-12-16T16:08:37.550585+03:00"
+    },
+    {
+      "object_id": 337,
+      "label": "paper",
+      "confidence": 0.9357,
+      "bbox": {
+        "x": 78,
+        "y": 275,
+        "w": 184,
+        "h": 132
+      },
+      "timestamp": "2026-12-16T16:08:43.638311+03:00"
+    },
+    {
+      "object_id": 338,
+      "label": "paper",
+      "confidence": 0.9897,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 144,
+        "h": 99
+      },
+      "timestamp": "2026-12-16T16:08:48.497404+03:00"
+    },
+    {
+      "object_id": 339,
+      "label": "plastic",
+      "confidence": 0.9083,
+      "bbox": {
+        "x": 77,
+        "y": 102,
+        "w": 53,
+        "h": 124
+      },
+      "timestamp": "2026-12-16T16:08:49.146449+03:00"
+    },
+    {
+      "object_id": 340,
+      "label": "paper",
+      "confidence": 0.9127,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 140,
+        "h": 113
+      },
+      "timestamp": "2026-12-16T16:08:53.222414+03:00"
+    },
+    {
+      "object_id": 341,
+      "label": "paper",
+      "confidence": 0.998,
+      "bbox": {
+        "x": 77,
+        "y": 325,
+        "w": 165,
+        "h": 107
+      },
+      "timestamp": "2026-12-16T16:08:55.602698+03:00"
+    },
+    {
+      "object_id": 342,
+      "label": "paper",
+      "confidence": 0.9534,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 144,
+        "h": 98
+      },
+      "timestamp": "2026-12-16T16:08:57.393422+03:00"
+    },
+    {
+      "object_id": 343,
+      "label": "paper",
+      "confidence": 0.9935,
+      "bbox": {
+        "x": 78,
+        "y": 158,
+        "w": 154,
+        "h": 123
+      },
+      "timestamp": "2026-12-16T16:08:58.512437+03:00"
+    },
+    {
+      "object_id": 344,
+      "label": "paper",
+      "confidence": 0.965,
+      "bbox": {
+        "x": 78,
+        "y": 353,
+        "w": 169,
+        "h": 79
+      },
+      "timestamp": "2026-12-16T16:09:00.910992+03:00"
+    },
+    {
+      "object_id": 345,
+      "label": "paper",
+      "confidence": 0.9007,
+      "bbox": {
+        "x": 78,
+        "y": 66,
+        "w": 146,
+        "h": 100
+      },
+      "timestamp": "2026-12-16T16:09:05.278307+03:00"
+    },
+    {
+      "object_id": 348,
+      "label": "paper",
+      "confidence": 0.9486,
+      "bbox": {
+        "x": 78,
+        "y": 324,
+        "w": 159,
+        "h": 108
+      },
+      "timestamp": "2026-12-16T16:09:12.365898+03:00"
+    },
+    {
+      "object_id": 353,
+      "label": "paper",
+      "confidence": 0.8624,
+      "bbox": {
+        "x": 77,
+        "y": 349,
+        "w": 132,
+        "h": 83
+      },
+      "timestamp": "2026-12-16T16:09:24.995340+03:00"
+    },
+    {
+      "object_id": 356,
+      "label": "paper",
+      "confidence": 0.805,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 140,
+        "h": 59
+      },
+      "timestamp": "2026-12-16T16:09:56.765810+03:00"
+    },
+    {
+      "object_id": 357,
+      "label": "paper",
+      "confidence": 0.9883,
+      "bbox": {
+        "x": 94,
+        "y": 48,
+        "w": 185,
+        "h": 67
+      },
+      "timestamp": "2026-12-16T16:10:03.405020+03:00"
+    },
+    {
+      "object_id": 358,
+      "label": "paper",
+      "confidence": 0.8934,
+      "bbox": {
+        "x": 77,
+        "y": 361,
+        "w": 154,
+        "h": 71
+      },
+      "timestamp": "2026-12-16T16:10:10.784165+03:00"
+    },
+    {
+      "object_id": 359,
+      "label": "paper",
+      "confidence": 0.9866,
+      "bbox": {
+        "x": 173,
+        "y": 73,
+        "w": 133,
+        "h": 117
+      },
+      "timestamp": "2026-12-16T16:10:19.370261+03:00"
+    },
+    {
+      "object_id": 360,
+      "label": "paper",
+      "confidence": 0.9972,
+      "bbox": {
+        "x": 120,
+        "y": 137,
+        "w": 215,
+        "h": 295
+      },
+      "timestamp": "2026-12-16T16:10:24.970870+03:00"
+    },
+    {
+      "object_id": 361,
+      "label": "paper",
+      "confidence": 0.9961,
+      "bbox": {
+        "x": 188,
+        "y": 346,
+        "w": 148,
+        "h": 86
+      },
+      "timestamp": "2026-12-16T16:10:25.504318+03:00"
+    },
+    {
+      "object_id": 362,
+      "label": "paper",
+      "confidence": 0.6972,
+      "bbox": {
+        "x": 77,
+        "y": 231,
+        "w": 76,
+        "h": 201
+      },
+      "timestamp": "2026-12-16T16:10:29.596775+03:00"
+    },
+    {
+      "object_id": 363,
+      "label": "plastic",
+      "confidence": 0.8134,
+      "bbox": {
+        "x": 77,
+        "y": 253,
+        "w": 118,
+        "h": 179
+      },
+      "timestamp": "2026-12-16T16:10:30.967940+03:00"
+    },
+    {
+      "object_id": 364,
+      "label": "paper",
+      "confidence": 0.8952,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:10:35.902882+03:00"
+    },
+    {
+      "object_id": 366,
+      "label": "paper",
+      "confidence": 0.913,
+      "bbox": {
+        "x": 309,
+        "y": 48,
+        "w": 61,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:10:39.555916+03:00"
+    },
+    {
+      "object_id": 368,
+      "label": "paper",
+      "confidence": 0.993,
+      "bbox": {
+        "x": 433,
+        "y": 255,
+        "w": 122,
+        "h": 177
+      },
+      "timestamp": "2026-12-16T16:10:40.729416+03:00"
+    },
+    {
+      "object_id": 372,
+      "label": "paper",
+      "confidence": 0.9991,
+      "bbox": {
+        "x": 96,
+        "y": 48,
+        "w": 243,
+        "h": 131
+      },
+      "timestamp": "2026-12-16T16:10:53.248330+03:00"
+    },
+    {
+      "object_id": 374,
+      "label": "paper",
+      "confidence": 0.7551,
+      "bbox": {
+        "x": 77,
+        "y": 343,
+        "w": 214,
+        "h": 89
+      },
+      "timestamp": "2026-12-16T16:10:55.615632+03:00"
+    },
+    {
+      "object_id": 375,
+      "label": "paper",
+      "confidence": 0.871,
+      "bbox": {
+        "x": 72,
+        "y": 263,
+        "w": 218,
+        "h": 169
+      },
+      "timestamp": "2026-12-16T16:10:57.549622+03:00"
+    },
+    {
+      "object_id": 376,
+      "label": "plastic",
+      "confidence": 0.9797,
+      "bbox": {
+        "x": 76,
+        "y": 159,
+        "w": 162,
+        "h": 185
+      },
+      "timestamp": "2026-12-16T16:11:04.504989+03:00"
+    },
+    {
+      "object_id": 377,
+      "label": "plastic",
+      "confidence": 0.8581,
+      "bbox": {
+        "x": 64,
+        "y": 319,
+        "w": 173,
+        "h": 113
+      },
+      "timestamp": "2026-12-16T16:11:08.592351+03:00"
+    },
+    {
+      "object_id": 378,
+      "label": "plastic",
+      "confidence": 0.9321,
+      "bbox": {
+        "x": 64,
+        "y": 284,
+        "w": 180,
+        "h": 148
+      },
+      "timestamp": "2026-12-16T16:11:16.268532+03:00"
+    },
+    {
+      "object_id": 379,
+      "label": "plastic",
+      "confidence": 0.9993,
+      "bbox": {
+        "x": 71,
+        "y": 342,
+        "w": 125,
+        "h": 90
+      },
+      "timestamp": "2026-12-16T16:11:22.794637+03:00"
+    },
+    {
+      "object_id": 380,
+      "label": "paper",
+      "confidence": 0.9911,
+      "bbox": {
+        "x": 64,
+        "y": 354,
+        "w": 135,
+        "h": 78
+      },
+      "timestamp": "2026-12-16T16:11:29.909742+03:00"
+    },
+    {
+      "object_id": 381,
+      "label": "paper",
+      "confidence": 0.9949,
+      "bbox": {
+        "x": 64,
+        "y": 358,
+        "w": 100,
+        "h": 74
+      },
+      "timestamp": "2026-12-16T16:11:54.224462+03:00"
+    },
+    {
+      "object_id": 382,
+      "label": "paper",
+      "confidence": 0.9985,
+      "bbox": {
+        "x": 80,
+        "y": 48,
+        "w": 164,
+        "h": 101
+      },
+      "timestamp": "2026-12-16T16:11:59.992643+03:00"
+    },
+    {
+      "object_id": 383,
+      "label": "paper",
+      "confidence": 0.9505,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 201,
+        "h": 124
+      },
+      "timestamp": "2026-12-16T16:12:18.540585+03:00"
+    },
+    {
+      "object_id": 384,
+      "label": "plastic",
+      "confidence": 0.9939,
+      "bbox": {
+        "x": 77,
+        "y": 354,
+        "w": 82,
+        "h": 78
+      },
+      "timestamp": "2026-12-16T16:12:41.089590+03:00"
+    },
+    {
+      "object_id": 385,
+      "label": "paper",
+      "confidence": 0.8991,
+      "bbox": {
+        "x": 77,
+        "y": 84,
+        "w": 141,
+        "h": 265
+      },
+      "timestamp": "2026-12-16T16:12:45.743057+03:00"
+    },
+    {
+      "object_id": 386,
+      "label": "paper",
+      "confidence": 0.968,
+      "bbox": {
+        "x": 285,
+        "y": 48,
+        "w": 56,
+        "h": 220
+      },
+      "timestamp": "2026-12-16T16:12:47.568503+03:00"
+    },
+    {
+      "object_id": 387,
+      "label": "paper",
+      "confidence": 0.9794,
+      "bbox": {
+        "x": 77,
+        "y": 173,
+        "w": 128,
+        "h": 229
+      },
+      "timestamp": "2026-12-16T16:12:51.906634+03:00"
+    },
+    {
+      "object_id": 388,
+      "label": "paper",
+      "confidence": 0.9739,
+      "bbox": {
+        "x": 77,
+        "y": 256,
+        "w": 91,
+        "h": 148
+      },
+      "timestamp": "2026-12-16T16:12:54.289267+03:00"
+    },
+    {
+      "object_id": 390,
+      "label": "paper",
+      "confidence": 0.9947,
+      "bbox": {
+        "x": 77,
+        "y": 305,
+        "w": 157,
+        "h": 127
+      },
+      "timestamp": "2026-12-16T16:12:56.426975+03:00"
+    },
+    {
+      "object_id": 391,
+      "label": "paper",
+      "confidence": 0.9979,
+      "bbox": {
+        "x": 77,
+        "y": 198,
+        "w": 193,
+        "h": 121
+      },
+      "timestamp": "2026-12-16T16:12:58.916044+03:00"
+    },
+    {
+      "object_id": 393,
+      "label": "paper",
+      "confidence": 0.9606,
+      "bbox": {
+        "x": 75,
+        "y": 145,
+        "w": 139,
+        "h": 134
+      },
+      "timestamp": "2026-12-16T16:13:06.696602+03:00"
+    },
+    {
+      "object_id": 394,
+      "label": "paper",
+      "confidence": 0.997,
+      "bbox": {
+        "x": 75,
+        "y": 48,
+        "w": 175,
+        "h": 124
+      },
+      "timestamp": "2026-12-16T16:13:12.244358+03:00"
+    },
+    {
+      "object_id": 395,
+      "label": "paper",
+      "confidence": 0.9771,
+      "bbox": {
+        "x": 75,
+        "y": 48,
+        "w": 171,
+        "h": 129
+      },
+      "timestamp": "2026-12-16T16:13:14.817704+03:00"
+    },
+    {
+      "object_id": 396,
+      "label": "paper",
+      "confidence": 0.8969,
+      "bbox": {
+        "x": 76,
+        "y": 347,
+        "w": 128,
+        "h": 85
+      },
+      "timestamp": "2026-12-16T16:13:20.025474+03:00"
+    },
+    {
+      "object_id": 397,
+      "label": "paper",
+      "confidence": 0.9989,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 161,
+        "h": 113
+      },
+      "timestamp": "2026-12-16T16:13:25.792518+03:00"
+    },
+    {
+      "object_id": 398,
+      "label": "paper",
+      "confidence": 0.9475,
+      "bbox": {
+        "x": 95,
+        "y": 318,
+        "w": 147,
+        "h": 114
+      },
+      "timestamp": "2026-12-16T16:13:30.543957+03:00"
+    },
+    {
+      "object_id": 399,
+      "label": "plastic",
+      "confidence": 0.8287,
+      "bbox": {
+        "x": 79,
+        "y": 48,
+        "w": 83,
+        "h": 276
+      },
+      "timestamp": "2026-12-16T16:13:47.428871+03:00"
+    },
+    {
+      "object_id": 400,
+      "label": "plastic",
+      "confidence": 0.8714,
+      "bbox": {
+        "x": 93,
+        "y": 48,
+        "w": 91,
+        "h": 170
+      },
+      "timestamp": "2026-12-16T16:13:50.194139+03:00"
+    },
+    {
+      "object_id": 401,
+      "label": "plastic",
+      "confidence": 0.9883,
+      "bbox": {
+        "x": 76,
+        "y": 163,
+        "w": 162,
+        "h": 228
+      },
+      "timestamp": "2026-12-16T16:13:54.260857+03:00"
+    },
+    {
+      "object_id": 402,
+      "label": "paper",
+      "confidence": 0.9809,
+      "bbox": {
+        "x": 84,
+        "y": 48,
+        "w": 101,
+        "h": 53
+      },
+      "timestamp": "2026-12-16T16:14:11.989552+03:00"
+    },
+    {
+      "object_id": 403,
+      "label": "plastic",
+      "confidence": 0.995,
+      "bbox": {
+        "x": 74,
+        "y": 369,
+        "w": 108,
+        "h": 63
+      },
+      "timestamp": "2026-12-16T16:14:45.206352+03:00"
+    },
+    {
+      "object_id": 404,
+      "label": "plastic",
+      "confidence": 0.9639,
+      "bbox": {
+        "x": 77,
+        "y": 182,
+        "w": 137,
+        "h": 170
+      },
+      "timestamp": "2026-12-16T16:14:54.009595+03:00"
+    },
+    {
+      "object_id": 405,
+      "label": "plastic",
+      "confidence": 0.8709,
+      "bbox": {
+        "x": 75,
+        "y": 48,
+        "w": 186,
+        "h": 107
+      },
+      "timestamp": "2026-12-16T16:15:08.639278+03:00"
+    },
+    {
+      "object_id": 406,
+      "label": "plastic",
+      "confidence": 0.9816,
+      "bbox": {
+        "x": 77,
+        "y": 363,
+        "w": 118,
+        "h": 58
+      },
+      "timestamp": "2026-12-16T16:15:10.832526+03:00"
+    },
+    {
+      "object_id": 407,
+      "label": "plastic",
+      "confidence": 0.9773,
+      "bbox": {
+        "x": 77,
+        "y": 65,
+        "w": 140,
+        "h": 104
+      },
+      "timestamp": "2026-12-16T16:15:16.014400+03:00"
+    },
+    {
+      "object_id": 408,
+      "label": "paper",
+      "confidence": 0.8189,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 176,
+        "h": 328
+      },
+      "timestamp": "2026-12-16T16:15:47.760851+03:00"
+    },
+    {
+      "object_id": 412,
+      "label": "paper",
+      "confidence": 0.664,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 139,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:19:18.103663+03:00"
+    },
+    {
+      "object_id": 414,
+      "label": "plastic",
+      "confidence": 0.7971,
+      "bbox": {
+        "x": 77,
+        "y": 70,
+        "w": 93,
+        "h": 362
+      },
+      "timestamp": "2026-12-16T16:19:19.454011+03:00"
+    },
+    {
+      "object_id": 413,
+      "label": "paper",
+      "confidence": 0.7369,
+      "bbox": {
+        "x": 214,
+        "y": 160,
+        "w": 87,
+        "h": 272
+      },
+      "timestamp": "2026-12-16T16:19:19.701347+03:00"
+    },
+    {
+      "object_id": 423,
+      "label": "paper",
+      "confidence": 0.9797,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 479,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:19:28.927554+03:00"
+    },
+    {
+      "object_id": 425,
+      "label": "plastic",
+      "confidence": 0.8473,
+      "bbox": {
+        "x": 452,
+        "y": 315,
+        "w": 90,
+        "h": 117
+      },
+      "timestamp": "2026-12-16T16:19:30.500789+03:00"
+    },
+    {
+      "object_id": 426,
+      "label": "plastic",
+      "confidence": 0.9195,
+      "bbox": {
+        "x": 124,
+        "y": 48,
+        "w": 439,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:19:31.990035+03:00"
+    },
+    {
+      "object_id": 427,
+      "label": "plastic",
+      "confidence": 0.9195,
+      "bbox": {
+        "x": 241,
+        "y": 155,
+        "w": 79,
+        "h": 164
+      },
+      "timestamp": "2026-12-16T16:19:33.499588+03:00"
+    },
+    {
+      "object_id": 430,
+      "label": "plastic",
+      "confidence": 0.8461,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 484,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:22:26.909105+03:00"
+    },
+    {
+      "object_id": 452,
+      "label": "plastic",
+      "confidence": 0.7573,
+      "bbox": {
+        "x": 103,
+        "y": 48,
+        "w": 254,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T16:49:23.130136+03:00"
+    },
+    {
+      "object_id": 462,
+      "label": "paper",
+      "confidence": 0.9135,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 381,
+        "h": 229
+      },
+      "timestamp": "2026-12-16T16:50:29.760890+03:00"
+    },
+    {
+      "object_id": 463,
+      "label": "plastic",
+      "confidence": 0.9721,
+      "bbox": {
+        "x": 224,
+        "y": 88,
+        "w": 54,
+        "h": 162
+      },
+      "timestamp": "2026-12-16T16:50:48.177582+03:00"
+    },
+    {
+      "object_id": 464,
+      "label": "plastic",
+      "confidence": 0.9987,
+      "bbox": {
+        "x": 143,
+        "y": 48,
+        "w": 247,
+        "h": 369
+      },
+      "timestamp": "2026-12-16T16:50:50.862459+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "paper",
+      "confidence": 0.9992,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 218,
+        "h": 119
+      },
+      "timestamp": "2026-12-16T19:40:07.457347+03:00"
+    },
+    {
+      "object_id": 6,
+      "label": "plastic",
+      "confidence": 0.79,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 163,
+        "h": 82
+      },
+      "timestamp": "2026-12-16T19:40:27.055982+03:00"
+    },
+    {
+      "object_id": 7,
+      "label": "paper",
+      "confidence": 0.9057,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 154,
+        "h": 243
+      },
+      "timestamp": "2026-12-16T19:40:49.212643+03:00"
+    },
+    {
+      "object_id": 8,
+      "label": "paper",
+      "confidence": 0.9883,
+      "bbox": {
+        "x": 76,
+        "y": 48,
+        "w": 211,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T19:40:55.404031+03:00"
+    },
+    {
+      "object_id": 9,
+      "label": "paper",
+      "confidence": 0.9452,
+      "bbox": {
+        "x": 64,
+        "y": 129,
+        "w": 240,
+        "h": 303
+      },
+      "timestamp": "2026-12-16T19:41:18.318295+03:00"
+    },
+    {
+      "object_id": 10,
+      "label": "paper",
+      "confidence": 0.981,
+      "bbox": {
+        "x": 67,
+        "y": 48,
+        "w": 173,
+        "h": 141
+      },
+      "timestamp": "2026-12-16T19:41:52.753874+03:00"
+    },
+    {
+      "object_id": 13,
+      "label": "paper",
+      "confidence": 0.851,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 181,
+        "h": 193
+      },
+      "timestamp": "2026-12-16T19:41:59.318318+03:00"
+    },
+    {
+      "object_id": 14,
+      "label": "paper",
+      "confidence": 0.9666,
+      "bbox": {
+        "x": 71,
+        "y": 318,
+        "w": 156,
+        "h": 114
+      },
+      "timestamp": "2026-12-16T19:42:00.749456+03:00"
+    },
+    {
+      "object_id": 16,
+      "label": "plastic",
+      "confidence": 0.9611,
+      "bbox": {
+        "x": 85,
+        "y": 48,
+        "w": 162,
+        "h": 105
+      },
+      "timestamp": "2026-12-16T19:42:09.716154+03:00"
+    },
+    {
+      "object_id": 17,
+      "label": "paper",
+      "confidence": 0.9874,
+      "bbox": {
+        "x": 74,
+        "y": 48,
+        "w": 205,
+        "h": 149
+      },
+      "timestamp": "2026-12-16T19:42:53.855455+03:00"
+    },
+    {
+      "object_id": 20,
+      "label": "paper",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 225,
+        "y": 48,
+        "w": 337,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T19:42:54.952362+03:00"
+    },
+    {
+      "object_id": 21,
+      "label": "paper",
+      "confidence": 0.9939,
+      "bbox": {
+        "x": 77,
+        "y": 71,
+        "w": 132,
+        "h": 238
+      },
+      "timestamp": "2026-12-16T19:42:57.845181+03:00"
+    },
+    {
+      "object_id": 22,
+      "label": "paper",
+      "confidence": 0.8919,
+      "bbox": {
+        "x": 80,
+        "y": 89,
+        "w": 112,
+        "h": 109
+      },
+      "timestamp": "2026-12-16T19:43:02.844959+03:00"
+    },
+    {
+      "object_id": 23,
+      "label": "paper",
+      "confidence": 0.846,
+      "bbox": {
+        "x": 77,
+        "y": 146,
+        "w": 154,
+        "h": 286
+      },
+      "timestamp": "2026-12-16T19:47:36.099203+03:00"
+    },
+    {
+      "object_id": 26,
+      "label": "plastic",
+      "confidence": 0.9183,
+      "bbox": {
+        "x": 77,
+        "y": 310,
+        "w": 235,
+        "h": 122
+      },
+      "timestamp": "2026-12-16T19:48:21.896388+03:00"
+    },
+    {
+      "object_id": 27,
+      "label": "paper",
+      "confidence": 0.9211,
+      "bbox": {
+        "x": 78,
+        "y": 226,
+        "w": 224,
+        "h": 182
+      },
+      "timestamp": "2026-12-16T19:48:27.358400+03:00"
+    },
+    {
+      "object_id": 28,
+      "label": "plastic",
+      "confidence": 0.8233,
+      "bbox": {
+        "x": 92,
+        "y": 293,
+        "w": 166,
+        "h": 130
+      },
+      "timestamp": "2026-12-16T19:48:48.763297+03:00"
+    },
+    {
+      "object_id": 29,
+      "label": "plastic",
+      "confidence": 0.9261,
+      "bbox": {
+        "x": 95,
+        "y": 275,
+        "w": 146,
+        "h": 116
+      },
+      "timestamp": "2026-12-16T19:48:51.587087+03:00"
+    },
+    {
+      "object_id": 37,
+      "label": "paper",
+      "confidence": 0.8538,
+      "bbox": {
+        "x": 99,
+        "y": 286,
+        "w": 105,
+        "h": 146
+      },
+      "timestamp": "2026-12-16T19:49:39.185105+03:00"
+    },
+    {
+      "object_id": 39,
+      "label": "plastic",
+      "confidence": 0.9907,
+      "bbox": {
+        "x": 100,
+        "y": 305,
+        "w": 89,
+        "h": 95
+      },
+      "timestamp": "2026-12-16T19:49:49.357554+03:00"
+    },
+    {
+      "object_id": 51,
+      "label": "paper",
+      "confidence": 0.991,
+      "bbox": {
+        "x": 77,
+        "y": 77,
+        "w": 233,
+        "h": 355
+      },
+      "timestamp": "2026-12-16T19:51:57.405592+03:00"
+    },
+    {
+      "object_id": 53,
+      "label": "paper",
+      "confidence": 0.7687,
+      "bbox": {
+        "x": 77,
+        "y": 167,
+        "w": 251,
+        "h": 265
+      },
+      "timestamp": "2026-12-16T19:52:09.810915+03:00"
+    },
+    {
+      "object_id": 55,
+      "label": "plastic",
+      "confidence": 0.9939,
+      "bbox": {
+        "x": 67,
+        "y": 198,
+        "w": 260,
+        "h": 234
+      },
+      "timestamp": "2026-12-16T19:52:19.371631+03:00"
+    },
+    {
+      "object_id": 57,
+      "label": "paper",
+      "confidence": 0.9914,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 238,
+        "h": 153
+      },
+      "timestamp": "2026-12-16T19:52:37.210922+03:00"
+    },
+    {
+      "object_id": 59,
+      "label": "paper",
+      "confidence": 0.8529,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 205,
+        "h": 282
+      },
+      "timestamp": "2026-12-16T19:52:54.929941+03:00"
+    },
+    {
+      "object_id": 61,
+      "label": "plastic",
+      "confidence": 0.8854,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 90,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T19:53:06.810173+03:00"
+    },
+    {
+      "object_id": 62,
+      "label": "paper",
+      "confidence": 0.9404,
+      "bbox": {
+        "x": 76,
+        "y": 48,
+        "w": 186,
+        "h": 79
+      },
+      "timestamp": "2026-12-16T19:53:10.928187+03:00"
+    },
+    {
+      "object_id": 63,
+      "label": "plastic",
+      "confidence": 0.9869,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 131,
+        "h": 112
+      },
+      "timestamp": "2026-12-16T19:53:34.007566+03:00"
+    },
+    {
+      "object_id": 64,
+      "label": "paper",
+      "confidence": 0.9923,
+      "bbox": {
+        "x": 78,
+        "y": 58,
+        "w": 32,
+        "h": 293
+      },
+      "timestamp": "2026-12-16T19:54:14.716298+03:00"
+    },
+    {
+      "object_id": 66,
+      "label": "paper",
+      "confidence": 0.9988,
+      "bbox": {
+        "x": 289,
+        "y": 133,
+        "w": 103,
+        "h": 299
+      },
+      "timestamp": "2026-12-16T19:54:15.607597+03:00"
+    },
+    {
+      "object_id": 67,
+      "label": "plastic",
+      "confidence": 0.8536,
+      "bbox": {
+        "x": 507,
+        "y": 281,
+        "w": 56,
+        "h": 151
+      },
+      "timestamp": "2026-12-16T19:54:16.826303+03:00"
+    },
+    {
+      "object_id": 68,
+      "label": "paper",
+      "confidence": 0.8528,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 223,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T19:54:25.573567+03:00"
+    },
+    {
+      "object_id": 70,
+      "label": "paper",
+      "confidence": 0.9492,
+      "bbox": {
+        "x": 81,
+        "y": 48,
+        "w": 227,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T19:54:30.313013+03:00"
+    },
+    {
+      "object_id": 71,
+      "label": "paper",
+      "confidence": 0.9988,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 189,
+        "h": 236
+      },
+      "timestamp": "2026-12-16T19:54:51.012194+03:00"
+    },
+    {
+      "object_id": 73,
+      "label": "paper",
+      "confidence": 0.9278,
+      "bbox": {
+        "x": 64,
+        "y": 163,
+        "w": 209,
+        "h": 206
+      },
+      "timestamp": "2026-12-16T19:55:09.472950+03:00"
+    },
+    {
+      "object_id": 74,
+      "label": "plastic",
+      "confidence": 0.7082,
+      "bbox": {
+        "x": 500,
+        "y": 298,
+        "w": 62,
+        "h": 134
+      },
+      "timestamp": "2026-12-16T19:56:01.238552+03:00"
+    },
+    {
+      "object_id": 77,
+      "label": "paper",
+      "confidence": 0.9585,
+      "bbox": {
+        "x": 96,
+        "y": 48,
+        "w": 26,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T19:56:07.578942+03:00"
+    },
+    {
+      "object_id": 1,
+      "label": "paper",
+      "confidence": 0.9128,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 159,
+        "h": 115
+      },
+      "timestamp": "2026-12-16T20:03:27.067319+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "plastic",
+      "confidence": 0.7781,
+      "bbox": {
+        "x": 86,
+        "y": 48,
+        "w": 140,
+        "h": 145
+      },
+      "timestamp": "2026-12-16T20:03:30.762901+03:00"
+    },
+    {
+      "object_id": 3,
+      "label": "paper",
+      "confidence": 0.8516,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 201,
+        "h": 204
+      },
+      "timestamp": "2026-12-16T20:03:35.747211+03:00"
+    },
+    {
+      "object_id": 6,
+      "label": "plastic",
+      "confidence": 0.9274,
+      "bbox": {
+        "x": 93,
+        "y": 48,
+        "w": 123,
+        "h": 107
+      },
+      "timestamp": "2026-12-16T20:03:38.763689+03:00"
+    },
+    {
+      "object_id": 7,
+      "label": "paper",
+      "confidence": 0.9225,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 84,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:03:43.273264+03:00"
+    },
+    {
+      "object_id": 8,
+      "label": "paper",
+      "confidence": 0.9952,
+      "bbox": {
+        "x": 79,
+        "y": 48,
+        "w": 109,
+        "h": 131
+      },
+      "timestamp": "2026-12-16T20:03:45.664915+03:00"
+    },
+    {
+      "object_id": 9,
+      "label": "paper",
+      "confidence": 0.9879,
+      "bbox": {
+        "x": 79,
+        "y": 48,
+        "w": 64,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:03:50.527879+03:00"
+    },
+    {
+      "object_id": 10,
+      "label": "plastic",
+      "confidence": 0.833,
+      "bbox": {
+        "x": 80,
+        "y": 48,
+        "w": 181,
+        "h": 118
+      },
+      "timestamp": "2026-12-16T20:03:54.219737+03:00"
+    },
+    {
+      "object_id": 11,
+      "label": "paper",
+      "confidence": 0.8509,
+      "bbox": {
+        "x": 79,
+        "y": 48,
+        "w": 158,
+        "h": 123
+      },
+      "timestamp": "2026-12-16T20:04:12.300003+03:00"
+    },
+    {
+      "object_id": 12,
+      "label": "plastic",
+      "confidence": 0.803,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 201,
+        "h": 194
+      },
+      "timestamp": "2026-12-16T20:04:16.752157+03:00"
+    },
+    {
+      "object_id": 14,
+      "label": "paper",
+      "confidence": 0.9644,
+      "bbox": {
+        "x": 75,
+        "y": 48,
+        "w": 195,
+        "h": 163
+      },
+      "timestamp": "2026-12-16T20:04:24.702451+03:00"
+    },
+    {
+      "object_id": 15,
+      "label": "plastic",
+      "confidence": 0.9768,
+      "bbox": {
+        "x": 106,
+        "y": 241,
+        "w": 128,
+        "h": 104
+      },
+      "timestamp": "2026-12-16T20:04:32.391404+03:00"
+    },
+    {
+      "object_id": 17,
+      "label": "paper",
+      "confidence": 0.9876,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:06:16.813159+03:00"
+    },
+    {
+      "object_id": 1,
+      "label": "paper",
+      "confidence": 0.9615,
+      "bbox": {
+        "x": 78,
+        "y": 72,
+        "w": 90,
+        "h": 97
+      },
+      "timestamp": "2026-12-16T20:48:24.446887+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "paper",
+      "confidence": 0.9906,
+      "bbox": {
+        "x": 78,
+        "y": 253,
+        "w": 84,
+        "h": 179
+      },
+      "timestamp": "2026-12-16T20:48:37.683911+03:00"
+    },
+    {
+      "object_id": 3,
+      "label": "paper",
+      "confidence": 0.9481,
+      "bbox": {
+        "x": 64,
+        "y": 277,
+        "w": 166,
+        "h": 155
+      },
+      "timestamp": "2026-12-16T20:48:54.056126+03:00"
+    },
+    {
+      "object_id": 5,
+      "label": "plastic",
+      "confidence": 0.9339,
+      "bbox": {
+        "x": 94,
+        "y": 138,
+        "w": 121,
+        "h": 145
+      },
+      "timestamp": "2026-12-16T20:49:13.396682+03:00"
+    },
+    {
+      "object_id": 6,
+      "label": "paper",
+      "confidence": 0.8844,
+      "bbox": {
+        "x": 77,
+        "y": 70,
+        "w": 149,
+        "h": 233
+      },
+      "timestamp": "2026-12-16T20:49:38.783457+03:00"
+    },
+    {
+      "object_id": 7,
+      "label": "paper",
+      "confidence": 0.9776,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 120,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:49:52.517665+03:00"
+    },
+    {
+      "object_id": 9,
+      "label": "paper",
+      "confidence": 0.9964,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 121,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:50:03.461131+03:00"
+    },
+    {
+      "object_id": 10,
+      "label": "paper",
+      "confidence": 0.9062,
+      "bbox": {
+        "x": 88,
+        "y": 100,
+        "w": 153,
+        "h": 332
+      },
+      "timestamp": "2026-12-16T20:50:10.996979+03:00"
+    },
+    {
+      "object_id": 13,
+      "label": "paper",
+      "confidence": 0.9876,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:50:24.205315+03:00"
+    },
+    {
+      "object_id": 14,
+      "label": "plastic",
+      "confidence": 0.9195,
+      "bbox": {
+        "x": 106,
+        "y": 48,
+        "w": 50,
+        "h": 253
+      },
+      "timestamp": "2026-12-16T20:50:27.960965+03:00"
+    },
+    {
+      "object_id": 15,
+      "label": "paper",
+      "confidence": 0.9238,
+      "bbox": {
+        "x": 78,
+        "y": 117,
+        "w": 151,
+        "h": 179
+      },
+      "timestamp": "2026-12-16T20:51:11.231200+03:00"
+    },
+    {
+      "object_id": 16,
+      "label": "paper",
+      "confidence": 0.9939,
+      "bbox": {
+        "x": 64,
+        "y": 323,
+        "w": 132,
+        "h": 109
+      },
+      "timestamp": "2026-12-16T20:51:29.705847+03:00"
+    },
+    {
+      "object_id": 17,
+      "label": "plastic",
+      "confidence": 0.9727,
+      "bbox": {
+        "x": 77,
+        "y": 285,
+        "w": 186,
+        "h": 147
+      },
+      "timestamp": "2026-12-16T20:51:39.595426+03:00"
+    },
+    {
+      "object_id": 18,
+      "label": "plastic",
+      "confidence": 0.8527,
+      "bbox": {
+        "x": 64,
+        "y": 81,
+        "w": 187,
+        "h": 273
+      },
+      "timestamp": "2026-12-16T20:52:19.377205+03:00"
+    },
+    {
+      "object_id": 19,
+      "label": "paper",
+      "confidence": 0.9395,
+      "bbox": {
+        "x": 78,
+        "y": 324,
+        "w": 65,
+        "h": 108
+      },
+      "timestamp": "2026-12-16T20:52:48.033225+03:00"
+    },
+    {
+      "object_id": 27,
+      "label": "plastic",
+      "confidence": 0.9903,
+      "bbox": {
+        "x": 97,
+        "y": 302,
+        "w": 129,
+        "h": 130
+      },
+      "timestamp": "2026-12-16T20:54:18.134512+03:00"
+    },
+    {
+      "object_id": 28,
+      "label": "paper",
+      "confidence": 0.9095,
+      "bbox": {
+        "x": 77,
+        "y": 280,
+        "w": 127,
+        "h": 152
+      },
+      "timestamp": "2026-12-16T20:54:29.787690+03:00"
+    },
+    {
+      "object_id": 30,
+      "label": "paper",
+      "confidence": 0.9991,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 234,
+        "h": 285
+      },
+      "timestamp": "2026-12-16T20:54:51.619515+03:00"
+    },
+    {
+      "object_id": 31,
+      "label": "paper",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 195,
+        "y": 238,
+        "w": 103,
+        "h": 99
+      },
+      "timestamp": "2026-12-16T20:54:52.031551+03:00"
+    },
+    {
+      "object_id": 33,
+      "label": "paper",
+      "confidence": 0.9998,
+      "bbox": {
+        "x": 96,
+        "y": 48,
+        "w": 254,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:55:52.244366+03:00"
+    },
+    {
+      "object_id": 34,
+      "label": "plastic",
+      "confidence": 0.8534,
+      "bbox": {
+        "x": 203,
+        "y": 238,
+        "w": 98,
+        "h": 93
+      },
+      "timestamp": "2026-12-16T20:55:53.099029+03:00"
+    },
+    {
+      "object_id": 37,
+      "label": "plastic",
+      "confidence": 0.9975,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 80,
+        "h": 79
+      },
+      "timestamp": "2026-12-16T20:56:06.776167+03:00"
+    },
+    {
+      "object_id": 39,
+      "label": "paper",
+      "confidence": 0.9876,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-16T20:57:14.085599+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "paper",
+      "confidence": 0.9219,
+      "bbox": {
+        "x": 75,
+        "y": 48,
+        "w": 488,
+        "h": 384
+      },
+      "timestamp": "2026-12-17T21:17:58.881629+03:00"
+    },
+    {
+      "object_id": 100003,
+      "label": "metal",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "timestamp": "2026-12-17T21:17:59.486136+03:00"
+    },
+    {
+      "object_id": 4,
+      "label": "plastic",
+      "confidence": 0.9894,
+      "bbox": {
+        "x": 386,
+        "y": 48,
+        "w": 190,
+        "h": 384
+      },
+      "timestamp": "2026-12-17T21:18:28.542468+03:00"
+    },
+    {
+      "object_id": 8,
+      "label": "paper",
+      "confidence": 0.9999,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-17T21:18:41.939960+03:00"
+    },
+    {
+      "object_id": 10,
+      "label": "paper",
+      "confidence": 0.8662,
+      "bbox": {
+        "x": 276,
+        "y": 48,
+        "w": 192,
+        "h": 249
+      },
+      "timestamp": "2026-12-17T21:18:48.763081+03:00"
+    },
+    {
+      "object_id": 11,
+      "label": "plastic",
+      "confidence": 0.8977,
+      "bbox": {
+        "x": 209,
+        "y": 48,
+        "w": 180,
+        "h": 67
+      },
+      "timestamp": "2026-12-17T21:18:51.023669+03:00"
+    },
+    {
+      "object_id": 12,
+      "label": "paper",
+      "confidence": 0.6254,
+      "bbox": {
+        "x": 278,
+        "y": 48,
+        "w": 183,
+        "h": 314
+      },
+      "timestamp": "2026-12-17T21:18:53.016213+03:00"
+    },
+    {
+      "object_id": 13,
+      "label": "paper",
+      "confidence": 0.945,
+      "bbox": {
+        "x": 328,
+        "y": 48,
+        "w": 197,
+        "h": 277
+      },
+      "timestamp": "2026-12-17T21:18:57.073065+03:00"
+    },
+    {
+      "object_id": 15,
+      "label": "plastic",
+      "confidence": 0.7926,
+      "bbox": {
+        "x": 279,
+        "y": 48,
+        "w": 187,
+        "h": 308
+      },
+      "timestamp": "2026-12-17T21:19:00.746793+03:00"
+    },
+    {
+      "object_id": 19,
+      "label": "paper",
+      "confidence": 0.9767,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 190,
+        "h": 64
+      },
+      "timestamp": "2026-12-17T21:19:07.574832+03:00"
+    },
+    {
+      "object_id": 21,
+      "label": "plastic",
+      "confidence": 0.9762,
+      "bbox": {
+        "x": 351,
+        "y": 48,
+        "w": 212,
+        "h": 247
+      },
+      "timestamp": "2026-12-17T21:19:14.826807+03:00"
+    },
+    {
+      "object_id": 22,
+      "label": "plastic",
+      "confidence": 0.8934,
+      "bbox": {
+        "x": 252,
+        "y": 344,
+        "w": 302,
+        "h": 88
+      },
+      "timestamp": "2026-12-17T21:19:15.126450+03:00"
+    },
+    {
+      "object_id": 24,
+      "label": "plastic",
+      "confidence": 0.9916,
+      "bbox": {
+        "x": 350,
+        "y": 48,
+        "w": 213,
+        "h": 384
+      },
+      "timestamp": "2026-12-17T21:19:17.664209+03:00"
+    },
+    {
+      "object_id": 25,
+      "label": "plastic",
+      "confidence": 0.9576,
+      "bbox": {
+        "x": 305,
+        "y": 48,
+        "w": 258,
+        "h": 348
+      },
+      "timestamp": "2026-12-17T21:19:21.161341+03:00"
+    },
+    {
+      "object_id": 26,
+      "label": "plastic",
+      "confidence": 0.9991,
+      "bbox": {
+        "x": 381,
+        "y": 48,
+        "w": 183,
+        "h": 353
+      },
+      "timestamp": "2026-12-17T21:19:25.089340+03:00"
+    },
+    {
+      "object_id": 29,
+      "label": "plastic",
+      "confidence": 0.9993,
+      "bbox": {
+        "x": 368,
+        "y": 48,
+        "w": 208,
+        "h": 384
+      },
+      "timestamp": "2026-12-17T21:19:29.982778+03:00"
+    },
+    {
+      "object_id": 100004,
+      "label": "metal",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "timestamp": "2026-12-17T21:19:35.979475+03:00"
+    },
+    {
+      "object_id": 30,
+      "label": "paper",
+      "confidence": 0.9536,
+      "bbox": {
+        "x": 99,
+        "y": 48,
+        "w": 193,
+        "h": 57
+      },
+      "timestamp": "2026-12-17T21:19:40.226996+03:00"
+    },
+    {
+      "object_id": 32,
+      "label": "paper",
+      "confidence": 0.9166,
+      "bbox": {
+        "x": 245,
+        "y": 48,
+        "w": 199,
+        "h": 333
+      },
+      "timestamp": "2026-12-17T21:19:42.225720+03:00"
+    },
+    {
+      "object_id": 33,
+      "label": "paper",
+      "confidence": 0.8518,
+      "bbox": {
+        "x": 87,
+        "y": 48,
+        "w": 189,
+        "h": 60
+      },
+      "timestamp": "2026-12-17T21:19:48.753788+03:00"
+    },
+    {
+      "object_id": 36,
+      "label": "paper",
+      "confidence": 0.9973,
+      "bbox": {
+        "x": 318,
+        "y": 48,
+        "w": 237,
+        "h": 34
+      },
+      "timestamp": "2026-12-17T21:20:03.217093+03:00"
+    },
+    {
+      "object_id": 35,
+      "label": "paper",
+      "confidence": 0.9222,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 207,
+        "h": 61
+      },
+      "timestamp": "2026-12-17T21:20:03.252101+03:00"
+    },
+    {
+      "object_id": 38,
+      "label": "paper",
+      "confidence": 0.7838,
+      "bbox": {
+        "x": 86,
+        "y": 48,
+        "w": 196,
+        "h": 60
+      },
+      "timestamp": "2026-12-17T21:20:15.046606+03:00"
+    },
+    {
+      "object_id": 39,
+      "label": "paper",
+      "confidence": 0.7943,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 130,
+        "h": 66
+      },
+      "timestamp": "2026-12-17T21:20:19.820494+03:00"
+    },
+    {
+      "object_id": 42,
+      "label": "paper",
+      "confidence": 0.8569,
+      "bbox": {
+        "x": 78,
+        "y": 48,
+        "w": 164,
+        "h": 64
+      },
+      "timestamp": "2026-12-17T21:20:24.305588+03:00"
+    },
+    {
+      "object_id": 44,
+      "label": "plastic",
+      "confidence": 0.8719,
+      "bbox": {
+        "x": 270,
+        "y": 79,
+        "w": 74,
+        "h": 100
+      },
+      "timestamp": "2026-12-17T21:20:32.462351+03:00"
+    },
+    {
+      "object_id": 100001,
+      "label": "metal",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "timestamp": "2026-12-18T02:51:37.836859+03:00"
+    },
+    {
+      "object_id": 100002,
+      "label": "metal",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "timestamp": "2026-12-18T02:51:41.776359+03:00"
+    },
+    {
+      "object_id": 100003,
+      "label": "metal",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "timestamp": "2026-12-18T02:53:07.944931+03:00"
+    },
+    {
+      "object_id": 1,
+      "label": "paper",
+      "confidence": 0.9417,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 484,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T02:57:19.479979+03:00"
+    },
+    {
+      "object_id": 2,
+      "label": "paper",
+      "confidence": 0.9837,
+      "bbox": {
+        "x": 78,
+        "y": 105,
+        "w": 280,
+        "h": 327
+      },
+      "timestamp": "2026-12-18T02:57:22.099842+03:00"
+    },
+    {
+      "object_id": 5,
+      "label": "paper",
+      "confidence": 0.8922,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T02:57:30.876019+03:00"
+    },
+    {
+      "object_id": 6,
+      "label": "paper",
+      "confidence": 0.9823,
+      "bbox": {
+        "x": 386,
+        "y": 292,
+        "w": 177,
+        "h": 140
+      },
+      "timestamp": "2026-12-18T02:57:32.156214+03:00"
+    },
+    {
+      "object_id": 8,
+      "label": "paper",
+      "confidence": 0.9944,
+      "bbox": {
+        "x": 77,
+        "y": 154,
+        "w": 182,
+        "h": 278
+      },
+      "timestamp": "2026-12-18T02:57:32.349526+03:00"
+    },
+    {
+      "object_id": 10,
+      "label": "paper",
+      "confidence": 0.996,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 484,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T02:57:44.041537+03:00"
+    },
+    {
+      "object_id": 15,
+      "label": "paper",
+      "confidence": 0.8331,
+      "bbox": {
+        "x": 64,
+        "y": 81,
+        "w": 365,
+        "h": 351
+      },
+      "timestamp": "2026-12-18T02:57:56.123359+03:00"
+    },
+    {
+      "object_id": 16,
+      "label": "paper",
+      "confidence": 0.9995,
+      "bbox": {
+        "x": 383,
+        "y": 311,
+        "w": 174,
+        "h": 121
+      },
+      "timestamp": "2026-12-18T02:57:56.575071+03:00"
+    },
+    {
+      "object_id": 19,
+      "label": "paper",
+      "confidence": 0.9779,
+      "bbox": {
+        "x": 76,
+        "y": 96,
+        "w": 256,
+        "h": 336
+      },
+      "timestamp": "2026-12-18T02:58:00.943547+03:00"
+    },
+    {
+      "object_id": 22,
+      "label": "paper",
+      "confidence": 0.9864,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 455,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T02:58:26.961522+03:00"
+    },
+    {
+      "object_id": 25,
+      "label": "paper",
+      "confidence": 0.9987,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T02:58:27.329177+03:00"
+    },
+    {
+      "object_id": 26,
+      "label": "paper",
+      "confidence": 0.9882,
+      "bbox": {
+        "x": 475,
+        "y": 283,
+        "w": 91,
+        "h": 149
+      },
+      "timestamp": "2026-12-18T02:58:28.912117+03:00"
+    },
+    {
+      "object_id": 27,
+      "label": "paper",
+      "confidence": 0.9735,
+      "bbox": {
+        "x": 78,
+        "y": 136,
+        "w": 208,
+        "h": 296
+      },
+      "timestamp": "2026-12-18T02:58:28.924789+03:00"
+    },
+    {
+      "object_id": 28,
+      "label": "paper",
+      "confidence": 0.9993,
+      "bbox": {
+        "x": 409,
+        "y": 307,
+        "w": 167,
+        "h": 125
+      },
+      "timestamp": "2026-12-18T02:58:29.927758+03:00"
+    },
+    {
+      "object_id": 29,
+      "label": "paper",
+      "confidence": 0.9803,
+      "bbox": {
+        "x": 175,
+        "y": 125,
+        "w": 222,
+        "h": 307
+      },
+      "timestamp": "2026-12-18T02:58:29.998926+03:00"
+    },
+    {
+      "object_id": 30,
+      "label": "paper",
+      "confidence": 0.9939,
+      "bbox": {
+        "x": 76,
+        "y": 82,
+        "w": 286,
+        "h": 350
+      },
+      "timestamp": "2026-12-18T02:58:30.733876+03:00"
+    },
+    {
+      "object_id": 31,
+      "label": "paper",
+      "confidence": 0.9352,
+      "bbox": {
+        "x": 78,
+        "y": 346,
+        "w": 130,
+        "h": 86
+      },
+      "timestamp": "2026-12-18T02:58:37.907420+03:00"
+    },
+    {
+      "object_id": 32,
+      "label": "paper",
+      "confidence": 1.0,
+      "bbox": {
+        "x": 422,
+        "y": 311,
+        "w": 141,
+        "h": 121
+      },
+      "timestamp": "2026-12-18T02:58:41.006860+03:00"
+    },
+    {
+      "object_id": 34,
+      "label": "paper",
+      "confidence": 0.9215,
+      "bbox": {
+        "x": 417,
+        "y": 274,
+        "w": 149,
+        "h": 158
+      },
+      "timestamp": "2026-12-18T02:59:32.110913+03:00"
+    },
+    {
+      "object_id": 35,
+      "label": "paper",
+      "confidence": 0.8768,
+      "bbox": {
+        "x": 93,
+        "y": 312,
+        "w": 130,
+        "h": 120
+      },
+      "timestamp": "2026-12-18T02:59:33.406620+03:00"
+    },
+    {
+      "object_id": 38,
+      "label": "paper",
+      "confidence": 0.9905,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T02:59:34.577709+03:00"
+    },
+    {
+      "object_id": 39,
+      "label": "paper",
+      "confidence": 0.9985,
+      "bbox": {
+        "x": 78,
+        "y": 117,
+        "w": 254,
+        "h": 315
+      },
+      "timestamp": "2026-12-18T02:59:36.341086+03:00"
+    },
+    {
+      "object_id": 40,
+      "label": "paper",
+      "confidence": 0.9807,
+      "bbox": {
+        "x": 335,
+        "y": 177,
+        "w": 228,
+        "h": 255
+      },
+      "timestamp": "2026-12-18T02:59:36.658409+03:00"
+    },
+    {
+      "object_id": 41,
+      "label": "paper",
+      "confidence": 0.9924,
+      "bbox": {
+        "x": 76,
+        "y": 235,
+        "w": 158,
+        "h": 197
+      },
+      "timestamp": "2026-12-18T02:59:37.226959+03:00"
+    },
+    {
+      "object_id": 42,
+      "label": "paper",
+      "confidence": 0.9705,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 270,
+        "h": 219
+      },
+      "timestamp": "2026-12-18T02:59:37.624946+03:00"
+    },
+    {
+      "object_id": 48,
+      "label": "paper",
+      "confidence": 0.84,
+      "bbox": {
+        "x": 76,
+        "y": 230,
+        "w": 185,
+        "h": 202
+      },
+      "timestamp": "2026-12-18T03:00:02.771979+03:00"
+    },
+    {
+      "object_id": 53,
+      "label": "paper",
+      "confidence": 0.9752,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:00:19.261571+03:00"
+    },
+    {
+      "object_id": 57,
+      "label": "paper",
+      "confidence": 0.7643,
+      "bbox": {
+        "x": 77,
+        "y": 121,
+        "w": 198,
+        "h": 311
+      },
+      "timestamp": "2026-12-18T03:00:22.258470+03:00"
+    },
+    {
+      "object_id": 59,
+      "label": "paper",
+      "confidence": 0.99,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 486,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:00:54.727978+03:00"
+    },
+    {
+      "object_id": 61,
+      "label": "plastic",
+      "confidence": 0.7972,
+      "bbox": {
+        "x": 75,
+        "y": 115,
+        "w": 188,
+        "h": 317
+      },
+      "timestamp": "2026-12-18T03:00:56.663179+03:00"
+    },
+    {
+      "object_id": 62,
+      "label": "paper",
+      "confidence": 0.9514,
+      "bbox": {
+        "x": 237,
+        "y": 293,
+        "w": 328,
+        "h": 139
+      },
+      "timestamp": "2026-12-18T03:00:58.908115+03:00"
+    },
+    {
+      "object_id": 63,
+      "label": "paper",
+      "confidence": 0.9697,
+      "bbox": {
+        "x": 337,
+        "y": 300,
+        "w": 226,
+        "h": 132
+      },
+      "timestamp": "2026-12-18T03:01:00.825967+03:00"
+    },
+    {
+      "object_id": 65,
+      "label": "paper",
+      "confidence": 0.9376,
+      "bbox": {
+        "x": 77,
+        "y": 265,
+        "w": 436,
+        "h": 167
+      },
+      "timestamp": "2026-12-18T03:02:43.316391+03:00"
+    },
+    {
+      "object_id": 68,
+      "label": "paper",
+      "confidence": 0.9767,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 501,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:03:04.480202+03:00"
+    },
+    {
+      "object_id": 69,
+      "label": "paper",
+      "confidence": 0.8487,
+      "bbox": {
+        "x": 67,
+        "y": 48,
+        "w": 509,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:03:07.421279+03:00"
+    },
+    {
+      "object_id": 70,
+      "label": "paper",
+      "confidence": 0.7347,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 502,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:03:08.811762+03:00"
+    },
+    {
+      "object_id": 74,
+      "label": "plastic",
+      "confidence": 0.8721,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 499,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:03:14.005109+03:00"
+    },
+    {
+      "object_id": 80,
+      "label": "paper",
+      "confidence": 0.8882,
+      "bbox": {
+        "x": 77,
+        "y": 48,
+        "w": 434,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:03:15.375076+03:00"
+    },
+    {
+      "object_id": 83,
+      "label": "paper",
+      "confidence": 0.8176,
+      "bbox": {
+        "x": 64,
+        "y": 48,
+        "w": 512,
+        "h": 384
+      },
+      "timestamp": "2026-12-18T03:03:27.180088+03:00"
+    },
+    {
+      "object_id": 87,
+      "label": "plastic",
+      "confidence": 0.7918,
+      "bbox": {
+        "x": 493,
+        "y": 322,
+        "w": 69,
+        "h": 110
+      },
+      "timestamp": "2026-12-18T03:03:31.039107+03:00"
+    }
+  ]
+}
