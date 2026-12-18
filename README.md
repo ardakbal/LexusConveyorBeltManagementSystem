@@ -6,7 +6,7 @@ Yapay zeka (Edge AI - MobileNetV2 TrashNet + OpenCV) ve NodeMCU (ESP8266) tabanl
 | Pin | Donanım Bileşeni | Açıklama |
 | :--- | :--- | :--- |
 | `A0` | LJ18A3-8-Z/BY Endüktif Metal Sensörü | Gerilim bölücü (3.0V güvenli çıkış), Eşik: `500` |
-| `D1` | MG996R Servo Motor | Default: `180°`, Plastik: `35°`, Kağıt: `70°`, Metal: `180°` |
+| `D1` | MG996R Servo Motor | Default: `180°`, Plastik: `145°`, Kağıt: `110°`, Metal: `180°` |
 | `D2` | L298N `ENA` Pini | DC Motor PWM Hız Kontrolü (`0` = Dur, `100-255` = Hız) |
 | `D5` | Kırmızı LED 1 | Plastik Kutusu (Tespit: Göz kırpma, `>=10`: Sabit `HIGH`) |
 | `D6` | Kırmızı LED 2 | Kağıt Kutusu (Tespit: Göz kırpma, `>=10`: Sabit `HIGH`) |
@@ -15,8 +15,8 @@ Yapay zeka (Edge AI - MobileNetV2 TrashNet + OpenCV) ve NodeMCU (ESP8266) tabanl
 | `D0` | Yeşil LED | DC Motor Aktif Göstergesi |
 
 ## 2. NodeMCU HTTP REST Uç Noktaları
-- `GET /atik?tur=P` → Plastik yönlendirme (`35°`)
-- `GET /atik?tur=K` → Kağıt yönlendirme (`70°`)
+- `GET /atik?tur=P` → Plastik yönlendirme (`145°`)
+- `GET /atik?tur=K` → Kağıt yönlendirme (`110°`)
 - `GET /motor?hiz=200` → Konveyör bant hız kontrolü (`0–255`)
 - `GET /sifirla` → Kutu sayaçlarını ve sabit kırmızı LED'leri sıfırla (`?tur=P|K|M` opsiyonel)
 - `GET /durum` → Sistemin anlık JSON durumu

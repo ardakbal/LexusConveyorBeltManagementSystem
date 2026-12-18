@@ -6,7 +6,7 @@ Mimari:
   3. CentroidTracker (tracker.py)        -> Kalıcı ID atama ve 5 kare oylaması
   4. TrashNet TFLite (classifier.py)     -> Paper / Plastic sınıflandırma
   5. NodeMCU Wi-Fi REST (nodemcu_wifi.py)->
-       - Plastik -> /atik?tur=P (35°) | Kağıt -> /atik?tur=K (70°) [ÖNCE SERVO]
+       - Plastik -> /atik?tur=P (145°) | Kağıt -> /atik?tur=K (110°) [ÖNCE SERVO]
        - NodeMCU A0 > 500 Metal -> Python'a "METAL" bildirir, kamera 2 sn baskılanır
        - DC Motor (/motor?hiz=..) ve Kutu Sıfırlama (/sifirla)
   6. Firebase RTDB (firebase_rtdb.py)    ->
@@ -217,10 +217,10 @@ def draw_hud(frame, roi_box, objects, detector, fps, summary, nodemcu_client, me
 
             if obj.final_category == "paper":
                 color = COLOR_PAPER
-                label = f"ID #{oid} | PAPER -> 70 deg ({obj.final_confidence * 100:.1f}%)"
+                label = f"ID #{oid} | PAPER -> 110 deg ({obj.final_confidence * 100:.1f}%)"
             elif obj.final_category == "plastic":
                 color = COLOR_PLASTIC
-                label = f"ID #{oid} | PLASTIC -> 35 deg ({obj.final_confidence * 100:.1f}%)"
+                label = f"ID #{oid} | PLASTIC -> 145 deg ({obj.final_confidence * 100:.1f}%)"
             else:
                 color = COLOR_ANALYZE
                 label = f"ID #{oid} | ANALYZING ({len(obj.votes)}/{config.MIN_VOTES_TO_DECIDE})"
@@ -396,7 +396,7 @@ def main():
                         )
                         obj.saved_to_json = True
                         if record:
-                            aci_bilgi = "35°" if record["label"] == "plastic" else "70°"
+                            aci_bilgi = "145°" if record["label"] == "plastic" else "110°"
                             print(
                                 f"[TESPIT] ID #{record['object_id']} | {record['label'].upper()} "
                                 f"(%{record['confidence'] * 100:.1f}) -> Servo {aci_bilgi} + Firebase"

@@ -5,7 +5,7 @@
  * Tek Parça Birleşik NodeMCU (ESP8266) Donanım Yazılımı:
  *   - Wi-Fi HTTP REST Sunucusu + mDNS (konveyor.local) + Sabit IP Opsiyonu
  *   - A0 : LJ18A3-8-Z/BY Endüktif Metal Sensörü (Gerilim bölücü, Eşik: 500)
- *   - D1 : MG996R Yönlendirici Servo (Default: 180°, Plastik: 35°, Kağıt: 70°, Metal: 180°)
+ *   - D1 : MG996R Yönlendirici Servo (Default: 180°, Plastik: 145°, Kağıt: 110°, Metal: 180°)
  *   - D2 : L298N ENA DC Konveyör Motor PWM Kontrolü (0-255)
  *   - D5 : Kırmızı LED 1 (Plastik Kutusu - Tespit: Göz kırpma, >=10: Sabit HIGH)
  *   - D6 : Kırmızı LED 2 (Kağıt Kutusu   - Tespit: Göz kırpma, >=10: Sabit HIGH)
@@ -40,8 +40,8 @@ IPAddress ALT_AG_MASKESI(255, 255, 255, 0);
 
 // Servo Açıları (Derece) ve MG996R PWM Darbe Sınırları
 #define SERVO_DEFAULT_ACI      180          // Bekleme (Default) açısı
-#define SERVO_PLASTIK_ACI      35           // Plastik yönlendirme açısı
-#define SERVO_KAGIT_ACI        70           // Kağıt yönlendirme açısı
+#define SERVO_PLASTIK_ACI      145          // Plastik yönlendirme açısı
+#define SERVO_KAGIT_ACI        110          // Kağıt yönlendirme açısı
 #define SERVO_METAL_ACI        180          // Metal yönlendirme açısı
 #define SERVO_MIN_US           500
 #define SERVO_MAX_US           2500
@@ -262,7 +262,7 @@ void servoKonumAyarla(int hedefAci, AktifGorev yeniGorev) {
     mevcutServoAci = hedefAci;
   }
 
-  // Sarı LED (D8): Default bekleme dışında (35°, 70° veya aktif Metal yönlendirmesinde) HIGH
+  // Sarı LED (D8): Default bekleme dışında (145°, 110° veya aktif Metal yönlendirmesinde) HIGH
   bool servoAktif = (aktifGorev != GOREV_BEKLEME);
   digitalWrite(PIN_LED_SERVO, servoAktif ? HIGH : LOW);
 
@@ -274,7 +274,7 @@ void servoKonumAyarla(int hedefAci, AktifGorev yeniGorev) {
   Serial.println(servoAktif ? F("HIGH") : F("LOW"));
 }
 
-/* Plastik (35°) veya Kağıt (70°) Yönlendirmesini Başlatır */
+/* Plastik (145°) veya Kağıt (110°) Yönlendirmesini Başlatır */
 bool atikYonlendir(AktifGorev tur) {
   if (tur != GOREV_METAL && metalKilidiAktifMi()) {
     Serial.println(F("[ONCELIK] Metal gecisi aktif! Kamera komutu yoksayildi."));
@@ -446,10 +446,10 @@ void httpRotalariTanimla() {
 
     if (tur == "P" || tur == "PLASTIK") {
       bool ok = atikYonlendir(GOREV_PLASTIK);
-      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Plastik (35 derece)" : "Metal onceligi aktif");
+      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Plastik (145 derece)" : "Metal onceligi aktif");
     } else if (tur == "K" || tur == "KAGIT") {
       bool ok = atikYonlendir(GOREV_KAGIT);
-      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Kagit (70 derece)" : "Metal onceligi aktif");
+      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Kagit (110 derece)" : "Metal onceligi aktif");
     } else if (tur == "M" || tur == "METAL") {
       atikYonlendir(GOREV_METAL);
       jsonDurumYaniti(200, "ok", "Metal (180 derece)");
@@ -462,13 +462,13 @@ void httpRotalariTanimla() {
   server.on("/plastik", HTTP_GET, []() {
     pythonIstemciKaydet();
     bool ok = atikYonlendir(GOREV_PLASTIK);
-    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Plastik (35 derece)" : "Metal onceligi aktif");
+    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Plastik (145 derece)" : "Metal onceligi aktif");
   });
 
   server.on("/kagit", HTTP_GET, []() {
     pythonIstemciKaydet();
     bool ok = atikYonlendir(GOREV_KAGIT);
-    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Kagit (70 derece)" : "Metal onceligi aktif");
+    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Kagit (110 derece)" : "Metal onceligi aktif");
   });
 
   // DC Konveyör Motor Kontrolü: /motor?hiz=0..255

@@ -1,8 +1,8 @@
 """
 Çift Yönlü NodeMCU ESP8266 Yerel Wi-Fi (HTTP REST) İletişim Modülü
 1. Python -> NodeMCU (Anlık Komut Gönderimi):
-   - Plastik tespiti : GET /atik?tur=P   (Servo 35°, Kırmızı LED D5, Sarı LED D8)
-   - Kağıt tespiti   : GET /atik?tur=K   (Servo 70°, Kırmızı LED D6, Sarı LED D8)
+   - Plastik tespiti : GET /atik?tur=P   (Servo 145°, Kırmızı LED D5, Sarı LED D8)
+   - Kağıt tespiti   : GET /atik?tur=K   (Servo 110°, Kırmızı LED D6, Sarı LED D8)
    - DC Motor hızı   : GET /motor?hiz=X  (0=Dur, 100-255=Çalış, Yeşil LED D0)
    - Kutu sıfırlama  : GET /sifirla      (Sayaçları 0 yapar, sabit Kırmızı LED'leri söndürür)
    - Sayaç senkron   : GET /sayac?p=..&k=..&m=..&limit=..
@@ -145,7 +145,7 @@ class NodeMCUWiFiClient:
     # DIŞA AÇIK ASENKRON KOMUT METOTLARI (0 ms bloklama)
     # ---------------------------------------------------------
     def trigger_servo(self, label: str):
-        """'paper' -> /atik?tur=K (70°), 'plastic' -> /atik?tur=P (35°) komutunu hemen yollar."""
+        """'paper' -> /atik?tur=K (110°), 'plastic' -> /atik?tur=P (145°) komutunu hemen yollar."""
         if not self.enabled:
             return
         if label == "plastic":
