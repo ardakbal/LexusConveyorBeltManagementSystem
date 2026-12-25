@@ -124,21 +124,45 @@ Android uygulaması `FirebaseDB` bileşeni ile Firebase Realtime Database üzeri
 
 ---
 
-## 🛠️ Prototip Yapım Süreci ve Fotoğraf Galerisi
+## 🛠️ Prototip Yapım Süreci ve Tüm Görsel Galeri
 
-| Şasi ve Tambur Hazırlığı | Siyah Konveyör Bandı Montajı | Elektronik ve Mekanik Entegrasyon | Kutu Uyarı LED'leri |
+### 1. Aşama: Şasi, Tambur ve Konveyör Bandı İmalatı
+
+| Şasi ve Tambur Kesimi | Tambur Yan Kapak Çizimi | Rulolar, Mil ve Motor Hazırlığı | Dönen Karton Tambur (1) |
 | :---: | :---: | :---: | :---: |
-| <img src="Gorsel_Materyaller/20261217_150715.jpg" width="200"/> | <img src="Gorsel_Materyaller/20261217_190352.jpg" width="200"/> | <img src="Gorsel_Materyaller/20261223_180806.jpg" width="200"/> | <img src="Gorsel_Materyaller/20261225_132037.jpg" width="200"/> |
+| <img src="Gorsel_Materyaller/20261217_150715.jpg" width="210"/><br/><sub>Oluklu mukavva şasi ve rulo tambur kesimi</sub> | <img src="Gorsel_Materyaller/20261217_150717.jpg" width="210"/><br/><sub>Tambur yan kapağının mukavva üzerine çizimi</sub> | <img src="Gorsel_Materyaller/20261217_150736.jpg" width="210"/><br/><sub>İki taşıyıcı rulo, ahşap mil, GA25-370 motor ve silikon</sub> | <img src="Gorsel_Materyaller/20261217_152351.jpg" width="210"/><br/><sub>Ahşap mil geçirilip sabitlenmiş karton tambur</sub> |
 
-<details>
-<summary><b>📸 Tüm Prototip ve Sunum Fotoğraflarını Göster</b></summary>
-<br/>
+| Tambur Mil Merkezleme (2) | Siyah Konveyör Bandı Montajı | Bant ve Yan Duvar Yerleşimi | Bant Gerginlik Kontrolü |
+| :---: | :---: | :---: | :---: |
+| <img src="Gorsel_Materyaller/20261217_152356.jpg" width="210"/><br/><sub>Tamburun mil üzerinde serbest dönüş testi</sub> | <img src="Gorsel_Materyaller/20261217_190352.jpg" width="210"/><br/><sub>Mat siyah Eva bant ve MG996R servo hazırlığı</sub> | <img src="Gorsel_Materyaller/20261217_190405.jpg" width="210"/><br/><sub>Siyah bandın şasi ve yan duvarlara hizalanması</sub> | <img src="Gorsel_Materyaller/20261217_190410.jpg" width="210"/><br/><sub>Konveyör bandı gerginlik ve hizalama kontrolü</sub> |
 
-| Üst Görünüm (Kapaklı) | Devre Yakın Çekim | Sunum Günü |
+### 2. Aşama: Elektronik Devre, Motor Sürücü ve İlk Testler
+
+| Elektronik Bileşen Yerleşimi | NodeMCU, L298N ve GA25-370 | İlk DC Motor Hız Testi | Gerilim Bölücü ve LED Dirençleri |
+| :---: | :---: | :---: | :---: |
+| <img src="Gorsel_Materyaller/20261217_154352.jpg" width="210"/><br/><sub>NodeMCU, L298N, jumper kablolar ve metal sensörü</sub> | <img src="Gorsel_Materyaller/20261217_154358.jpg" width="210"/><br/><sub>GA25-370 (12V 130 RPM), L298N ve NodeMCU V3</sub> | <img src="Gorsel_Materyaller/20261217_163321.jpg" width="210"/><br/><sub>L298N ve DC motorun NodeMCU üzerinden ilk testi</sub> | <img src="Gorsel_Materyaller/20261217_201429.jpg" width="210"/><br/><sub>4×330 Ω gerilim bölücü (12V → 3.0V) ve LED dirençleri</sub> |
+
+| İlk Entegre Sistem Testi | Tripodlu Kamera ve LED Testi | Son Mekanik ve Elektronik Montaj |
 | :---: | :---: | :---: |
-| <img src="Gorsel_Materyaller/20261225_131906.jpg" width="260"/> | <img src="Gorsel_Materyaller/20261225_131808.jpg" width="260"/> | <img src="Gorsel_Materyaller/20261225_103307.jpg" width="260"/> |
+| <img src="Gorsel_Materyaller/IMG-20261217-WA0055.jpg" width="280"/><br/><sub>Tripod kamera, metal sensörü, servo ve motor testi</sub> | <img src="Gorsel_Materyaller/IMG-20261217-WA0060.jpg" width="280"/><br/><sub>Telefon kamerası ve aktif durum LED'leriyle üstten test</sub> | <img src="Gorsel_Materyaller/20261223_180806.jpg" width="280"/><br/><sub>Servo, motor ve şasi parçalarının sıcak silikonla sabitlenmesi</sub> |
 
-</details>
+### 3. Aşama: Tamamlanan Prototip Detay Çekimleri ve Sunum Günü
+
+| Servo Kolu ve Sarı LED (D8) | Yönlendirme Hattı Perspektifi | Prototip Üstten Genel Görünüm | Elektronik Kontrol Kutusu |
+| :---: | :---: | :---: | :---: |
+| <img src="Gorsel_Materyaller/20261225_131402.jpg" width="210"/><br/><sub>MG996R servo, ahşap kol ve sarı aktiflik LED'i</sub> | <img src="Gorsel_Materyaller/20261225_131409.jpg" width="210"/><br/><sub>Yönlendirme bölgesi, kamera penceresi ve DC motor</sub> | <img src="Gorsel_Materyaller/20261225_131808.jpg" width="210"/><br/><sub>Kontrol kutusu, kamera köprüsü ve güç adaptörü</sub> | <img src="Gorsel_Materyaller/20261225_131812.jpg" width="210"/><br/><sub>NodeMCU, breadboard ve L298N'in kutu içi yerleşimi</sub> |
+
+| L298N Sürücü Yakın Çekim | NodeMCU Pin & Direnç Detayı | Metal Sensörü & Yeşil LED (D0) | Kamera Köprüsü Kuş Bakışı |
+| :---: | :---: | :---: | :---: |
+| <img src="Gorsel_Materyaller/20261225_131818.jpg" width="210"/><br/><sub>L298N 12V klemens ve PWM kontrol bağlantıları</sub> | <img src="Gorsel_Materyaller/20261225_131822.jpg" width="210"/><br/><sub>A0, D0, D1, D2, D5–D8 pinleri ve 4×330 Ω bölücü</sub> | <img src="Gorsel_Materyaller/20261225_131832.jpg" width="210"/><br/><sub>LJ18A3-8-Z/BY sensör konumu ve yeşil motor LED'i</sub> | <img src="Gorsel_Materyaller/20261225_131906.jpg" width="210"/><br/><sub>Üst kamera köprüsü ve optik görüş penceresi</sub> |
+
+| Devre Kutusu Geniş Açı | DC Motor – Tambur Bağlantısı | Gizli Kablo Kanalı Detayı | Kutu Uyarı LED'leri (D5, D6) |
+| :---: | :---: | :---: | :---: |
+| <img src="Gorsel_Materyaller/20261225_131927.jpg" width="210"/><br/><sub>Etiketli kablolama ve devre kutusu geniş açısı</sub> | <img src="Gorsel_Materyaller/20261225_131947.jpg" width="210"/><br/><sub>GA25-370 12V 130 RPM motorun mil bağlantısı</sub> | <img src="Gorsel_Materyaller/20261225_131958.jpg" width="210"/><br/><sub>Şasi içinden geçirilen düzenli LED kablo kanalı</sub> | <img src="Gorsel_Materyaller/20261225_132037.jpg" width="210"/><br/><sub>Plastik ve Kağıt kutuları için kırmızı uyarı LED'leri</sub> |
+
+| Konveyör Hattı Yan Görünüm | Proje Sunum Günü |
+| :---: | :---: |
+| <img src="Gorsel_Materyaller/20261225_132051.jpg" width="380"/><br/><sub>Çalışma hattı, kamera açıklığı, DC motor ve servo yönlendirici kol</sub> | <img src="Gorsel_Materyaller/20261225_103307.jpg" width="380"/><br/><sub>Sakarya Üniversitesi BSM313 proje sunumu — Arda AKBAL & Mert İNCE</sub> |
 
 ---
 
