@@ -42,6 +42,14 @@ Sistem; konveyör bant üzerindeki **Metal**, **Plastik** ve **Kağıt** atıkla
 - **Bant Renginden Bağımsız Edge AI:** OpenCV **MOG2** adaptif arka plan çıkarma + `CentroidTracker` (kalıcı ID) + Hugging Face **`ahmzakif/TrashNet-Classification`** kuantize MobileNetV2 **TFLite (XNNPACK)** modeli (~22 ms CPU çıkarımı) ve **5 karelik güven ağırlıklı oylama**.
 - **Otomatik Taşma Koruması:** Herhangi bir hazne dolduğunda (`mevcut >= limit`) ilgili kırmızı LED sabit `HIGH` yanar ve DC konveyör motoru otomatik olarak durdurulur; mobil uygulamadan **"Kovayı Boşalt"** yapıldığında bant kaldığı yerden akmaya devam eder.
 
+### 🔀 Sistem Akış Şeması
+
+<p align="center">
+  <img src="Gorsel_Materyaller/akis_semasi.png" alt="Sistem Akış Şeması" width="620"/>
+  <br/>
+  <em>Metal sensörü, görüntü işleme sınıflandırması, Firebase kaydı ve kova doluluk kontrolü akış diyagramı</em>
+</p>
+
 ---
 
 ## 🤖 Yapay Zeka ve Görüntü İşleme Çıktıları
@@ -85,6 +93,14 @@ Android uygulaması `FirebaseDB` bileşeni ile Firebase Realtime Database üzeri
 | `D0` | Yeşil LED + 330 Ω | DC Motor Aktif Göstergesi (Bant dönerken `HIGH`) |
 
 > **Gerilim Bölücü Hesabı:** $R_1 = 3 \times 330\,\Omega = 990\,\Omega$ (üst kol) ve $R_2 = 330\,\Omega$ (alt kol) ile $V_{out} = 12\text{V} \times \frac{330}{990 + 330} = 3.0\text{V}$ elde edilerek ESP8266 `A0` girişi (maks. `3.3V`) güvenle korunmuştur. Tüm güç kaynakları ortak toprak (**Common GND**) hattında birleştirilmiştir.
+
+### 📐 Elektronik Devre Bağlantı Şeması
+
+<p align="center">
+  <img src="Gorsel_Materyaller/devre.png" alt="Elektronik Devre Bağlantı Şeması" width="750"/>
+  <br/>
+  <em>NodeMCU ESP8266, L298N, GA25-370 DC Motor, MG996R Servo, LJ18A3-8-Z/BY Metal Sensörü (4×330 Ω gerilim bölücü) ve 5 LED devre şeması</em>
+</p>
 
 ---
 
