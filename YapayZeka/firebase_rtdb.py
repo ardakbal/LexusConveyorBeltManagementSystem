@@ -85,6 +85,9 @@ class FirebaseBridge:
         self._last_target_speed = None
         self._prev_bins = None
         self._initial_synced = False
+        self._any_bin_full = False
+        self._prev_any_bin_full = False
+        self._full_bin_names = []
 
         if self.enabled:
             print(f"[FIREBASE] Realtime Database aktif -> {self.db_url}")
@@ -170,35 +173,45 @@ class FirebaseBridge:
     # ---------------------------------------------------------
     def _poller_loop(self):
         while not self._stop_event.is_set():
-            kontrol = self._http_json("GET", "kontrol", quiet=True)
             kovalar = self._http_json("GET", "kovalar", quiet=True)
+            kontrol = self._http_json("GET", "kontrol", quiet=True)
+
+            # Önce kovaları işle (herhangi bir kova doluysa motoru otomatik durdurma bilgisini güncelle)
+            if isinstance(kovalar, dict):
+                self._process_kovalar(kovalar)
 
             if isinstance(kontrol, dict):
                 self._process_kontrol(kontrol)
-
-            if isinstance(kovalar, dict):
-                self._process_kovalar(kovalar)
 
             time.sleep(self.poll_interval)
 
     def _process_kontrol(self, kontrol: dict):
         bant_aktif = _parse_bool(kontrol.get("bant_calisiyor", False))
 
-        # Şemada bant_hizi varsa onu kullan, yoksa varsayılan PWM hızı (200) kullan (şemaya yeni alan yazmaz!)
+        # Şemada bant_hizi varsa onu kullan, yoksa varsayılan PWM hızı (config.DEFAULT_MOTOR_SPEED) kullan
         if "bant_hizi" in kontrol:
             istenen_hiz = _parse_int(kontrol.get("bant_hizi"), config.DEFAULT_MOTOR_SPEED)
             istenen_hiz = max(0, min(255, istenen_hiz))
         else:
             istenen_hiz = config.DEFAULT_MOTOR_SPEED
 
-        hedef_motor_hizi = istenen_hiz if bant_aktif else 0
+        # Herhangi bir kova limitine ulaştıysa (mevcut >= limit) DC motoru otomatik durdur;
+        # kova boşaltıldığında ve bant_calisiyor=true ise otomatik devam et
+        hedef_motor_hizi = 0 if self._any_bin_full else (istenen_hiz if bant_aktif else 0)
 
         if self._last_target_speed is None or hedef_motor_hizi != self._last_target_speed:
             self._last_target_speed = hedef_motor_hizi
-            print(
-                f"[FIREBASE <-] Bant kontrol degisti: bant_calisiyor={bant_aktif} "
-                f"-> NodeMCU Motor PWM={hedef_motor_hizi}"
-            )
+            if self._any_bin_full:
+                dolu_txt = ", ".join(self._full_bin_names)
+                print(
+                    f"[FIREBASE <-] KOVA DOLU ({dolu_txt})! "
+                    f"DC Motor otomatik durduruluyor (PWM=0)."
+                )
+            else:
+                print(
+                    f"[FIREBASE <-] Bant kontrol: bant_calisiyor={bant_aktif} "
+                    f"-> NodeMCU Motor PWM={hedef_motor_hizi}"
+                )
             if callable(self.on_motor_command):
                 try:
                     self.on_motor_command(hedef_motor_hizi)
@@ -225,10 +238,47 @@ class FirebaseBridge:
                 self.on_reset_command("")
 
     def _process_kovalar(self, kovalar: dict):
-        p_val = _parse_int((kovalar.get("plastik") or {}).get("mevcut"), 0)
-        k_val = _parse_int((kovalar.get("kagit") or {}).get("mevcut"), 0)
-        m_val = _parse_int((kovalar.get("metal") or {}).get("mevcut"), 0)
-        lim_val = _parse_int((kovalar.get("plastik") or {}).get("limit"), 10)
+        p_node = kovalar.get("plastik") or {}
+        k_node = kovalar.get("kagit") or {}
+        m_node = kovalar.get("metal") or {}
+
+        p_val = _parse_int(p_node.get("mevcut"), 0)
+        k_val = _parse_int(k_node.get("mevcut"), 0)
+        m_val = _parse_int(m_node.get("mevcut"), 0)
+
+        p_lim = max(1, _parse_int(p_node.get("limit"), 10))
+        k_lim = max(1, _parse_int(k_node.get("limit"), 10))
+        m_lim = max(1, _parse_int(m_node.get("limit"), 10))
+        lim_val = p_lim
+
+        # Herhangi bir kova kendi limitine ulaştı mı kontrol et
+        full_bins = []
+        if p_val >= p_lim:
+            full_bins.append("Plastik")
+        if k_val >= k_lim:
+            full_bins.append("Kagit")
+        if m_val >= m_lim:
+            full_bins.append("Metal")
+
+        self._full_bin_names = full_bins
+        self._any_bin_full = len(full_bins) > 0
+
+        # Doluluk durum geçişinde Firebase durum mesajını güncelle (şemayı bozmadan)
+        if self._any_bin_full and not self._prev_any_bin_full:
+            self._http_json(
+                "PATCH",
+                "",
+                {"kontrol/durum_mesaji": f"Kova Dolu ({', '.join(full_bins)})! Bant Durdu"},
+                quiet=True,
+            )
+        elif not self._any_bin_full and self._prev_any_bin_full:
+            self._http_json(
+                "PATCH",
+                "",
+                {"kontrol/durum_mesaji": "Kova Bosaltildi - Sistem Hazir"},
+                quiet=True,
+            )
+        self._prev_any_bin_full = self._any_bin_full
 
         current = {"plastik": p_val, "kagit": k_val, "metal": m_val}
 

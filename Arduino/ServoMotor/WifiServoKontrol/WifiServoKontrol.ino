@@ -5,11 +5,15 @@
  * Tek Parça Birleşik NodeMCU (ESP8266) Donanım Yazılımı:
  *   - Wi-Fi HTTP REST Sunucusu + mDNS (konveyor.local) + Sabit IP Opsiyonu
  *   - A0 : LJ18A3-8-Z/BY Endüktif Metal Sensörü (Gerilim bölücü, Eşik: 500)
- *   - D1 : MG996R Yönlendirici Servo (Default: 180°, Plastik: 145°, Kağıt: 110°, Metal: 180°)
+ *   - D1 : MG996R Yönlendirici Servo (Default: 0°, Plastik: 35°, Kağıt: 70°,
+ * Metal: 0°)
  *   - D2 : L298N ENA DC Konveyör Motor PWM Kontrolü (0-255)
- *   - D5 : Kırmızı LED 1 (Plastik Kutusu - Tespit: Göz kırpma, >=10: Sabit HIGH)
- *   - D6 : Kırmızı LED 2 (Kağıt Kutusu   - Tespit: Göz kırpma, >=10: Sabit HIGH)
- *   - D7 : Kırmızı LED 3 (Metal Kutusu   - Tespit: Göz kırpma, >=10: Sabit HIGH)
+ *   - D5 : Kırmızı LED 1 (Plastik Kutusu - Tespit: Göz kırpma, >=10: Sabit
+ * HIGH)
+ *   - D6 : Kırmızı LED 2 (Kağıt Kutusu   - Tespit: Göz kırpma, >=10: Sabit
+ * HIGH)
+ *   - D7 : Kırmızı LED 3 (Metal Kutusu   - Tespit: Göz kırpma, >=10: Sabit
+ * HIGH)
  *   - D8 : Sarı LED      (Servo Aktif Göstergesi)
  *   - D0 : Yeşil LED     (DC Motor Aktif Göstergesi)
  *
@@ -17,60 +21,67 @@
  *        Tüm zamanlamalar %100 millis() tabanlıdır (non-blocking).
  ********************************************************************/
 
-#include <ESP8266WiFi.h>
-#include <ESP8266WebServer.h>
-#include <ESP8266mDNS.h>
 #include <ESP8266HTTPClient.h>
-#include <WiFiClient.h>
+#include <ESP8266WebServer.h>
+#include <ESP8266WiFi.h>
+#include <ESP8266mDNS.h>
 #include <Servo.h>
+#include <WiFiClient.h>
 
 // ==================================================================
 // 1. KALİBRASYON VE SİSTEM SABİTLERİ (KOLAY AYAR BÖLÜMÜ)
 // ==================================================================
-#define WLAN_SSID              "MiArWH"
-#define WLAN_PASSWORD          "M120834A"
-#define MDNS_ADRESI            "konveyor"   // http://konveyor.local
-#define WEB_SUNUCU_PORT        80
+#define WLAN_SSID "za"
+#define WLAN_PASSWORD "12345689"
+#define MDNS_ADRESI "konveyor" // http://konveyor.local
+#define WEB_SUNUCU_PORT 80
 
-// İsteğe bağlı Sabit IP (Hotspot alt ağınıza göre true yapıp düzenleyebilirsiniz)
-#define SABIT_IP_KULLAN        false
+// İsteğe bağlı Sabit IP (Hotspot alt ağınıza göre true yapıp
+// düzenleyebilirsiniz)
+#define SABIT_IP_KULLAN false
 IPAddress YEREL_IP(192, 168, 43, 150);
 IPAddress AG_GECIDI(192, 168, 43, 1);
 IPAddress ALT_AG_MASKESI(255, 255, 255, 0);
 
 // Servo Açıları (Derece) ve MG996R PWM Darbe Sınırları
-#define SERVO_DEFAULT_ACI      180          // Bekleme (Default) açısı
-#define SERVO_PLASTIK_ACI      145          // Plastik yönlendirme açısı
-#define SERVO_KAGIT_ACI        110          // Kağıt yönlendirme açısı
-#define SERVO_METAL_ACI        180          // Metal yönlendirme açısı
-#define SERVO_MIN_US           500
-#define SERVO_MAX_US           2500
+#define SERVO_DEFAULT_ACI                                                      \
+  0 // Bekleme (Default) açısı (0° -> Saat yönü tersi dönüş için başlangıç)
+#define SERVO_PLASTIK_ACI                                                      \
+  69 // Plastik yönlendirme açısı (0° -> 35° saat yönünün tersine)
+#define SERVO_KAGIT_ACI                                                        \
+  79 // Kağıt yönlendirme açısı   (0° -> 70° saat yönünün tersine)
+#define SERVO_METAL_ACI 0 // Metal yönlendirme açısı   (düz geçiş)
+#define SERVO_MIN_US 500
+#define SERVO_MAX_US 2500
 
 // Metal Sensörü ve Kutu Doluluk Eşikleri
-#define METAL_ESIK_DEGER       500          // A0: Metal yok ~0-20, Metal var ~900
-#define KUTU_DOLU_ESIK         10           // 10 atıkta ilgili kırmızı LED sabit yanar
+#define METAL_ESIK_DEGER 500 // A0: Metal yok ~0-20, Metal var ~900
+#define KUTU_DOLU_ESIK 10    // 10 atıkta ilgili kırmızı LED sabit yanar
 
 // Zamanlama Sabitleri (Milisaniye - Tamamı millis() ile çalışır)
-#define SERVO_TUTMA_SURESI     2000         // Plastik/Kağıt kolunun açık kalma süresi (ms)
-#define METAL_KILIT_SURESI     2000         // Metal geçerken kamera komutlarını yoksayma süresi (ms)
-#define METAL_OKUMA_ARALIGI    25           // A0 okuma periyodu (ms)
-#define METAL_TEKRAR_KORUMA    1200         // Aynı metal cismin çift sayılmasını önleme (ms)
-#define LED_BLINK_SURESI       350          // Kırmızı LED tek sefer yanıp sönme süresi (ms)
-#define WIFI_KONTROL_ARALIGI   1000         // Wi-Fi bağlantı durumu kontrol periyodu (ms)
-#define WIFI_YENIDEN_DENEME    10000        // Kopma durumunda yeniden bağlanma periyodu (ms)
-#define SERI_DURUM_ARALIGI     15000        // Seri porta periyodik IP/durum yazdırma (ms)
+#define SERVO_TUTMA_SURESI 5000 // Plastik/Kağıt kolunun açık kalma süresi (ms)
+#define METAL_KILIT_SURESI                                                     \
+  5000 // Metal geçerken kamera komutlarını yoksayma süresi (ms)
+#define METAL_OKUMA_ARALIGI 25 // A0 okuma periyodu (ms)
+#define METAL_TEKRAR_KORUMA                                                    \
+  1200                       // Aynı metal cismin çift sayılmasını önleme (ms)
+#define LED_BLINK_SURESI 350 // Kırmızı LED tek sefer yanıp sönme süresi (ms)
+#define WIFI_KONTROL_ARALIGI 1000 // Wi-Fi bağlantı durumu kontrol periyodu (ms)
+#define WIFI_YENIDEN_DENEME                                                    \
+  10000 // Kopma durumunda yeniden bağlanma periyodu (ms)
+#define SERI_DURUM_ARALIGI 15000 // Seri porta periyodik IP/durum yazdırma (ms)
 
 // ==================================================================
 // 2. KESİN NODEMCU (ESP8266) PİN HARİTASI (D3, D4, RX, TX KULLANILMAZ)
 // ==================================================================
-#define PIN_METAL_SENSOR       A0           // LJ18A3-8-Z/BY (Gerilim bölücü çıkışı)
-#define PIN_SERVO              D1           // MG996R PWM Sinyal
-#define PIN_MOTOR_ENA          D2           // L298N ENA PWM Hız Kontrolü (0-255)
-#define PIN_LED_PLASTIK        D5           // Kırmızı LED 1 (Plastik Kutusu)
-#define PIN_LED_KAGIT          D6           // Kırmızı LED 2 (Kağıt Kutusu)
-#define PIN_LED_METAL          D7           // Kırmızı LED 3 (Metal Kutusu)
-#define PIN_LED_SERVO          D8           // Sarı LED      (Servo Aktif Göstergesi)
-#define PIN_LED_MOTOR          D0           // Yeşil LED     (DC Motor Aktif Göstergesi)
+#define PIN_METAL_SENSOR A0 // LJ18A3-8-Z/BY (Gerilim bölücü çıkışı)
+#define PIN_SERVO D1        // MG996R PWM Sinyal
+#define PIN_MOTOR_ENA D2    // L298N ENA PWM Hız Kontrolü (0-255)
+#define PIN_LED_PLASTIK D5  // Kırmızı LED 1 (Plastik Kutusu)
+#define PIN_LED_KAGIT D6    // Kırmızı LED 2 (Kağıt Kutusu)
+#define PIN_LED_METAL D7    // Kırmızı LED 3 (Metal Kutusu)
+#define PIN_LED_SERVO D8    // Sarı LED      (Servo Aktif Göstergesi)
+#define PIN_LED_MOTOR D0    // Yeşil LED     (DC Motor Aktif Göstergesi)
 
 // ==================================================================
 // 3. GLOBAL NESNELER VE DURUM DEĞİŞKENLERİ
@@ -78,52 +89,52 @@ IPAddress ALT_AG_MASKESI(255, 255, 255, 0);
 enum AktifGorev {
   GOREV_BEKLEME = 0,
   GOREV_PLASTIK = 1,
-  GOREV_KAGIT   = 2,
-  GOREV_METAL   = 3
+  GOREV_KAGIT = 2,
+  GOREV_METAL = 3
 };
 
 Servo servoMotor;
 ESP8266WebServer server(WEB_SUNUCU_PORT);
 
 // Servo ve Motor Durumları
-AktifGorev aktifGorev          = GOREV_BEKLEME;
-int mevcutServoAci             = SERVO_DEFAULT_ACI;
-int motorHizi                  = 0;
-unsigned long gorevBaslangic   = 0;
-unsigned long metalKilitBitis  = 0;
+AktifGorev aktifGorev = GOREV_BEKLEME;
+int mevcutServoAci = SERVO_DEFAULT_ACI;
+int motorHizi = 0;
+unsigned long gorevBaslangic = 0;
+unsigned long metalKilitBitis = 0;
 
 // Metal Sensörü Durumları
-bool metalAlgilandi            = false;
-int sonA0Degeri                = 0;
-unsigned long sonMetalOkuma    = 0;
-unsigned long sonMetalTetik    = 0;
-unsigned long metalOlayId      = 0;
+bool metalAlgilandi = false;
+int sonA0Degeri = 0;
+unsigned long sonMetalOkuma = 0;
+unsigned long sonMetalTetik = 0;
+unsigned long metalOlayId = 0;
 
 // Kutu Sayaçları ve Kırmızı LED Zamanlayıcıları
-int sayacPlastik               = 0;
-int sayacKagit                 = 0;
-int sayacMetal                 = 0;
-int kutuLimiti                 = KUTU_DOLU_ESIK;
+int sayacPlastik = 0;
+int sayacKagit = 0;
+int sayacMetal = 0;
+int kutuLimiti = KUTU_DOLU_ESIK;
 
-bool blinkPlastikAktif         = false;
-bool blinkKagitAktif           = false;
-bool blinkMetalAktif           = false;
-unsigned long blinkPlastikBas  = 0;
-unsigned long blinkKagitBas    = 0;
-unsigned long blinkMetalBas    = 0;
+bool blinkPlastikAktif = false;
+bool blinkKagitAktif = false;
+bool blinkMetalAktif = false;
+unsigned long blinkPlastikBas = 0;
+unsigned long blinkKagitBas = 0;
+unsigned long blinkMetalBas = 0;
 
 // Wi-Fi ve Python Dinleyici Bilgileri
-bool wifiBagli                 = false;
-bool sunucuBaslatildi          = false;
-bool mdnsBaslatildi            = false;
-unsigned long sonWifiKontrol   = 0;
-unsigned long sonWifiDeneme    = 0;
-unsigned long sonSeriRapor     = 0;
+bool wifiBagli = false;
+bool sunucuBaslatildi = false;
+bool mdnsBaslatildi = false;
+unsigned long sonWifiKontrol = 0;
+unsigned long sonWifiDeneme = 0;
+unsigned long sonSeriRapor = 0;
 
 IPAddress pythonIp;
-uint16_t pythonPort            = 5050;
-bool pythonKayitli             = false;
-bool metalBildirimBekliyor     = false;
+uint16_t pythonPort = 5050;
+bool pythonKayitli = false;
+bool metalBildirimBekliyor = false;
 
 // ==================================================================
 // 4. YARDIMCI DONANIM FONKSİYONLARI
@@ -132,12 +143,16 @@ bool metalKilidiAktifMi() {
   return (metalKilitBitis > 0) && ((long)(metalKilitBitis - millis()) > 0);
 }
 
-const char* gorevMetni() {
+const char *gorevMetni() {
   switch (aktifGorev) {
-    case GOREV_PLASTIK: return "plastik";
-    case GOREV_KAGIT:   return "kagit";
-    case GOREV_METAL:   return "metal";
-    default:            return "bekleme";
+  case GOREV_PLASTIK:
+    return "plastik";
+  case GOREV_KAGIT:
+    return "kagit";
+  case GOREV_METAL:
+    return "metal";
+  default:
+    return "bekleme";
   }
 }
 
@@ -211,7 +226,7 @@ void kutuSayaciArtir(AktifGorev tur) {
 }
 
 /* Kutuları Sıfırlar (Tümü veya P / K / M) */
-void kutulariSifirla(const String& tur) {
+void kutulariSifirla(const String &tur) {
   String t = tur;
   t.toUpperCase();
 
@@ -239,8 +254,10 @@ void kutulariSifirla(const String& tur) {
 
 /* DC Motor Hızını (0-255) ve D0 Yeşil LED'i Ayarlar */
 void motorHizAyarla(int yeniHiz) {
-  if (yeniHiz < 0) yeniHiz = 0;
-  if (yeniHiz > 255) yeniHiz = 255;
+  if (yeniHiz < 0)
+    yeniHiz = 0;
+  if (yeniHiz > 255)
+    yeniHiz = 255;
 
   motorHizi = yeniHiz;
   analogWrite(PIN_MOTOR_ENA, motorHizi);
@@ -262,7 +279,8 @@ void servoKonumAyarla(int hedefAci, AktifGorev yeniGorev) {
     mevcutServoAci = hedefAci;
   }
 
-  // Sarı LED (D8): Default bekleme dışında (145°, 110° veya aktif Metal yönlendirmesinde) HIGH
+  // Sarı LED (D8): Default bekleme dışında (145°, 110° veya aktif Metal
+  // yönlendirmesinde) HIGH
   bool servoAktif = (aktifGorev != GOREV_BEKLEME);
   digitalWrite(PIN_LED_SERVO, servoAktif ? HIGH : LOW);
 
@@ -277,7 +295,8 @@ void servoKonumAyarla(int hedefAci, AktifGorev yeniGorev) {
 /* Plastik (145°) veya Kağıt (110°) Yönlendirmesini Başlatır */
 bool atikYonlendir(AktifGorev tur) {
   if (tur != GOREV_METAL && metalKilidiAktifMi()) {
-    Serial.println(F("[ONCELIK] Metal gecisi aktif! Kamera komutu yoksayildi."));
+    Serial.println(
+        F("[ONCELIK] Metal gecisi aktif! Kamera komutu yoksayildi."));
     return false;
   }
 
@@ -338,7 +357,8 @@ void pythonaMetalBildir() {
   http.setTimeout(150);
 
   String url = "http://" + pythonIp.toString() + ":" + String(pythonPort) +
-               "/metal?id=" + String(metalOlayId) + "&a0=" + String(sonA0Degeri);
+               "/metal?id=" + String(metalOlayId) +
+               "&a0=" + String(sonA0Degeri);
 
   if (http.begin(client, url)) {
     int kod = http.GET();
@@ -359,8 +379,10 @@ void metalSensorGuncelle() {
   sonA0Degeri = analogRead(PIN_METAL_SENSOR);
   bool yeniDurum = (sonA0Degeri > METAL_ESIK_DEGER);
 
-  // Yükselen kenar + tekrar koruma süresi: Metal sensör önünden geçerken 1 kez tetikler
-  if (yeniDurum && !metalAlgilandi && (simdi - sonMetalTetik >= METAL_TEKRAR_KORUMA)) {
+  // Yükselen kenar + tekrar koruma süresi: Metal sensör önünden geçerken 1 kez
+  // tetikler
+  if (yeniDurum && !metalAlgilandi &&
+      (simdi - sonMetalTetik >= METAL_TEKRAR_KORUMA)) {
     sonMetalTetik = simdi;
     metalOlayId++;
 
@@ -369,7 +391,8 @@ void metalSensorGuncelle() {
     Serial.print(F(" | Olay ID: "));
     Serial.println(metalOlayId);
 
-    // 1. Bilgisayara sormadan servoyu anında 180° yap ve kamera komutlarını kilitle
+    // 1. Bilgisayara sormadan servoyu anında 180° yap ve kamera komutlarını
+    // kilitle
     atikYonlendir(GOREV_METAL);
 
     // 2. Python'a Wi-Fi üzerinden anında "METAL" bildirimi gönder
@@ -387,14 +410,15 @@ void metalSensorGuncelle() {
 // ==================================================================
 // 6. HTTP REST SUNUCUSU (/atik, /motor, /sifirla, /sayac, /baglan, /durum)
 // ==================================================================
-void jsonDurumYaniti(int httpKod, const char* sonuc, const char* mesaj) {
+void jsonDurumYaniti(int httpKod, const char *sonuc, const char *mesaj) {
   String json = "{";
   json += "\"sonuc\":\"" + String(sonuc) + "\",";
   json += "\"mesaj\":\"" + String(mesaj) + "\",";
   json += "\"gorev\":\"" + String(gorevMetni()) + "\",";
   json += "\"aci\":" + String(mevcutServoAci) + ",";
   json += "\"motor_hizi\":" + String(motorHizi) + ",";
-  json += "\"metal_kilit\":" + String(metalKilidiAktifMi() ? "true" : "false") + ",";
+  json += "\"metal_kilit\":" + String(metalKilidiAktifMi() ? "true" : "false") +
+          ",";
   json += "\"metal_olay_id\":" + String(metalOlayId) + ",";
   json += "\"a0\":" + String(sonA0Degeri) + ",";
   json += "\"sayaclar\":{";
@@ -446,15 +470,18 @@ void httpRotalariTanimla() {
 
     if (tur == "P" || tur == "PLASTIK") {
       bool ok = atikYonlendir(GOREV_PLASTIK);
-      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Plastik (145 derece)" : "Metal onceligi aktif");
+      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli",
+                      ok ? "Plastik (145 derece)" : "Metal onceligi aktif");
     } else if (tur == "K" || tur == "KAGIT") {
       bool ok = atikYonlendir(GOREV_KAGIT);
-      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Kagit (110 derece)" : "Metal onceligi aktif");
+      jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli",
+                      ok ? "Kagit (110 derece)" : "Metal onceligi aktif");
     } else if (tur == "M" || tur == "METAL") {
       atikYonlendir(GOREV_METAL);
       jsonDurumYaniti(200, "ok", "Metal (180 derece)");
     } else {
-      jsonDurumYaniti(400, "hata", "Gecersiz tur! /atik?tur=P veya /atik?tur=K kullanin");
+      jsonDurumYaniti(400, "hata",
+                      "Gecersiz tur! /atik?tur=P veya /atik?tur=K kullanin");
     }
   });
 
@@ -462,25 +489,30 @@ void httpRotalariTanimla() {
   server.on("/plastik", HTTP_GET, []() {
     pythonIstemciKaydet();
     bool ok = atikYonlendir(GOREV_PLASTIK);
-    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Plastik (145 derece)" : "Metal onceligi aktif");
+    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli",
+                    ok ? "Plastik (145 derece)" : "Metal onceligi aktif");
   });
 
   server.on("/kagit", HTTP_GET, []() {
     pythonIstemciKaydet();
     bool ok = atikYonlendir(GOREV_KAGIT);
-    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli", ok ? "Kagit (110 derece)" : "Metal onceligi aktif");
+    jsonDurumYaniti(200, ok ? "ok" : "metal_kilitli",
+                    ok ? "Kagit (110 derece)" : "Metal onceligi aktif");
   });
 
   // DC Konveyör Motor Kontrolü: /motor?hiz=0..255
   server.on("/motor", HTTP_GET, []() {
     pythonIstemciKaydet();
     if (!server.hasArg("hiz")) {
-      jsonDurumYaniti(400, "hata", "hiz parametresi eksik! Ornek: /motor?hiz=200");
+      jsonDurumYaniti(400, "hata",
+                      "hiz parametresi eksik! Ornek: /motor?hiz=200");
       return;
     }
     int hiz = server.arg("hiz").toInt();
     motorHizAyarla(hiz);
-    jsonDurumYaniti(200, "ok", (motorHizi > 0) ? "DC motor calisiyor" : "DC motor durduruldu");
+    jsonDurumYaniti(200, "ok",
+                    (motorHizi > 0) ? "DC motor calisiyor"
+                                    : "DC motor durduruldu");
   });
 
   // Kutu Sayaçlarını Sıfırlama: /sifirla veya /sifirla?tur=P|K|M
@@ -491,22 +523,29 @@ void httpRotalariTanimla() {
     jsonDurumYaniti(200, "ok", "Kutu sayaclari sifirlandi");
   });
 
-  // Firebase ile Başlangıç / Değişim Sayaç Senkronizasyonu: /sayac?p=3&k=1&m=5&limit=10
+  // Firebase ile Başlangıç / Değişim Sayaç Senkronizasyonu:
+  // /sayac?p=3&k=1&m=5&limit=10
   server.on("/sayac", HTTP_GET, []() {
     pythonIstemciKaydet();
-    if (server.hasArg("p")) sayacPlastik = max(0, (int)server.arg("p").toInt());
-    if (server.hasArg("k")) sayacKagit   = max(0, (int)server.arg("k").toInt());
-    if (server.hasArg("m")) sayacMetal   = max(0, (int)server.arg("m").toInt());
+    if (server.hasArg("p"))
+      sayacPlastik = max(0, (int)server.arg("p").toInt());
+    if (server.hasArg("k"))
+      sayacKagit = max(0, (int)server.arg("k").toInt());
+    if (server.hasArg("m"))
+      sayacMetal = max(0, (int)server.arg("m").toInt());
     if (server.hasArg("limit")) {
       int lim = server.arg("limit").toInt();
-      if (lim > 0) kutuLimiti = lim;
+      if (lim > 0)
+        kutuLimiti = lim;
     }
     kirmiziLedleriYenile();
     jsonDurumYaniti(200, "ok", "Sayaclar senkronize edildi");
   });
 
   server.onNotFound([]() {
-    jsonDurumYaniti(404, "hata", "Bilinmeyen rota! /atik, /motor, /sifirla, /durum kullanin");
+    jsonDurumYaniti(
+        404, "hata",
+        "Bilinmeyen rota! /atik, /motor, /sifirla, /durum kullanin");
   });
 }
 
@@ -577,7 +616,8 @@ void wifiDurumGuncelle() {
     }
   }
 
-  // Seri Monitör sonradan açılsa bile IP adresinin görülmesi için periyodik özet
+  // Seri Monitör sonradan açılsa bile IP adresinin görülmesi için periyodik
+  // özet
   if (wifiBagli && (simdi - sonSeriRapor >= SERI_DURUM_ARALIGI)) {
     sonSeriRapor = simdi;
     Serial.print(F("[DURUM] IP: "));
@@ -603,16 +643,16 @@ void setup() {
 
   // 1. Tüm LED pinlerini çıkış yap ve başlangıçta LOW olarak sabitle
   pinMode(PIN_LED_PLASTIK, OUTPUT);
-  pinMode(PIN_LED_KAGIT,   OUTPUT);
-  pinMode(PIN_LED_METAL,   OUTPUT);
-  pinMode(PIN_LED_SERVO,   OUTPUT);
-  pinMode(PIN_LED_MOTOR,   OUTPUT);
+  pinMode(PIN_LED_KAGIT, OUTPUT);
+  pinMode(PIN_LED_METAL, OUTPUT);
+  pinMode(PIN_LED_SERVO, OUTPUT);
+  pinMode(PIN_LED_MOTOR, OUTPUT);
 
   digitalWrite(PIN_LED_PLASTIK, LOW);
-  digitalWrite(PIN_LED_KAGIT,   LOW);
-  digitalWrite(PIN_LED_METAL,   LOW);
-  digitalWrite(PIN_LED_SERVO,   LOW);
-  digitalWrite(PIN_LED_MOTOR,   LOW);
+  digitalWrite(PIN_LED_KAGIT, LOW);
+  digitalWrite(PIN_LED_METAL, LOW);
+  digitalWrite(PIN_LED_SERVO, LOW);
+  digitalWrite(PIN_LED_MOTOR, LOW);
 
   // 2. DC Motor kapalı (0) başlat
   analogWriteRange(255);
@@ -639,16 +679,19 @@ void setup() {
 }
 
 void loop() {
-  wifiDurumGuncelle();          // Non-blocking Wi-Fi bağlantı ve yeniden bağlanma takibi
+  wifiDurumGuncelle(); // Non-blocking Wi-Fi bağlantı ve yeniden bağlanma takibi
 
   if (wifiBagli && sunucuBaslatildi) {
-    server.handleClient();      // HTTP REST isteklerini işle (/atik, /motor, /sifirla, /durum)
+    server.handleClient(); // HTTP REST isteklerini işle (/atik, /motor,
+                           // /sifirla, /durum)
     if (mdnsBaslatildi) {
-      MDNS.update();            // konveyor.local mDNS yanıtlayıcısı
+      MDNS.update(); // konveyor.local mDNS yanıtlayıcısı
     }
   }
 
-  metalSensorGuncelle();        // A0 > 500 metal kontrolü, 180° öncelik kilidi ve Python bildirimi
-  servoZamanlayiciGuncelle();   // Yönlendirme süresi bitince 180° default açıya ve D8 LOW'a dönüş
-  kirmiziLedleriYenile();       // Kırmızı LED göz kırpma ve >=10 sabit HIGH yönetimi
+  metalSensorGuncelle(); // A0 > 500 metal kontrolü, 180° öncelik kilidi ve
+                         // Python bildirimi
+  servoZamanlayiciGuncelle(); // Yönlendirme süresi bitince 180° default açıya
+                              // ve D8 LOW'a dönüş
+  kirmiziLedleriYenile(); // Kırmızı LED göz kırpma ve >=10 sabit HIGH yönetimi
 }

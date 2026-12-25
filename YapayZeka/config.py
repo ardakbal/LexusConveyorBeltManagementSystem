@@ -70,7 +70,7 @@ OUTPUT_JSON_PATH = os.path.join(os.path.dirname(__file__), "detections.json")
 FIREBASE_RTDB_URL = "https://otonomatikayristirma-default-rtdb.firebaseio.com"
 FIREBASE_ENABLED = True
 FIREBASE_POLL_INTERVAL = 1.0     # Mobil/Web kontrol komutlarını okuma periyodu (sn)
-DEFAULT_MOTOR_SPEED = 200        # bant_calisiyor=true olduğunda varsayılan L298N PWM hızı (100-255)
+DEFAULT_MOTOR_SPEED = 75        # bant_calisiyor=true olduğunda varsayılan L298N PWM hızı (100-255)
 
 # =========================================================
 # 7. ÇİFT YÖNLÜ NODEMCU WI-FI (HTTP REST) AYARLARI
