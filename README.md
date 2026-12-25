@@ -19,7 +19,13 @@ Sistem; konveyör bant üzerindeki **Metal**, **Plastik** ve **Kağıt** atıkla
   <em>Tamamlanmış donanım prototipi: NodeMCU ESP8266, L298N, GA25-370 DC Motor, MG996R Servo, LJ18A3-8-Z/BY Metal Sensörü ve 5 Durum LED'i</em>
 </p>
 
-🎬 **Çalışma Demosu Videosu:** [VID-20261225-WA0004.mp4](Gorsel_Materyaller/VID-20261225-WA0004.mp4)
+### 🎬 Çalışma Demosu Videosu
+
+<p align="center">
+  <video src="https://raw.githubusercontent.com/ardakbal/LexusConveyorBeltManagementSystem/main/Gorsel_Materyaller/VID-20261225-WA0004.mp4" controls width="720"></video>
+  <br/>
+  <em>Video doğrudan oynatılmazsa indirmek/izlemek için: <a href="Gorsel_Materyaller/VID-20261225-WA0004.mp4">VID-20261225-WA0004.mp4</a></em>
+</p>
 
 ---
 
